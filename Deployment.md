@@ -1,0 +1,87 @@
+Deployment of Location Service consists of two stages: entering the required information in the service and adding the link to the service in the library's search interface. Information is entered through the web browser-based maintenance interface. This does not call for any special technical skills. Except for a few cases, information can be entered in any order, but the order described below is the most convenient.
+
+Deployment concludes with the addition of the Location Service link in the library system’s collection catalogue. This is best done after all the required information has been entered.
+
+### Default template
+
+The best way to begin entering information is to create a default template (System template), since it allows for language-specific obligatory templates to be easily created when adding languages. Add the basic HTML page structure to the default template so that users need not write it every time they create a new template.
+
+### Languages
+
+Languages are best added at the very beginning, since many other phases involve language-specific information. Languages may be added at a later stage, but this means that information related to the languages must be entered separately for subject matters, locations and templates. No restrictions apply to the number of languages used.
+
+It is very easy to add languages: you simply enter the appropriate language code and name. Select the Create templates option if the obligatory language-specific templates are to be automatically created when adding a language. Examples:
+
+```
+Code: fi
+Name: Finnish
+
+Code: en
+Name: English
+
+Code: it
+Name: Italian
+```
+
+**The value of the lang parameter passed in the link to Location Service, which was added in the collection catalogue, must be one of the language codes defined in the system.** If you change the language code you must also update it in the collection catalogue link.
+
+It is also possible to edit and delete languages. To delete a language, ensure that no template, subject matter, location description or other similar information has been linked to it in the system.
+
+### Subject Matters
+
+Subject matters are used as a means to describe collections and shelves, and can be defined in any language entered into the system. A subject matter entry includes at least one descriptive word and the language of the subject matter. Subject matters are linked to locations when adding or modifying a location. Subject matters included in the service can be freely edited later, and the changes will be automatically displayed for all the locations to which the subject matter has been linked. A subject matter can be deleted if it is not linked to a location.
+	
+Functionalities related to subject matters can be found through the Subject Matters page in the maintenance application.
+
+###  Images and maps
+	
+The difference between maps and images is that maps are language-specific while images are not. When adding maps to the service, a separate map version must be added for each language.
+
+Images and maps are primarily displayed in connection with location information and can be added to all locations in the service. However, they must first be added to the service before they can be linked to the locations. Images and maps added to the service can also be handled using normal HTML conventions, that is, by adding to the template an img tag that points to the image or map. Images and maps can be added as links or by uploading the files to the server. The maintenance application verifies that the added links work and displays a notification of any invalid links. Supported file formats include JPG, PNG, GIF and BMP. All image files linked to a particular map must be in the same format.
+
+Maps are language-specific while images are not. When uploading maps to the server, a separate map version must be added for each language. In addition, all files linked to a particular map must be in the same format. Separate maps are required for each language even if the maps do not include language-specific information. If maps are added as links, different language versions cannot be defined. Such maps are instead displayed in the same way for all languages.
+
+Deleting images and maps uploaded to the server removes the files permanently. Only files that are not used for any location can be deleted from the server.
+
+Use the Images and Maps page in the maintenance application to handle images and maps.
+
+###  Locations
+
+As long as languages, subject matters, images and maps have been entered into the system before locations, all the required information can be linked to them at the time of entry. This means that location information does not need to be separately edited after the addition of subject matters.
+
+Location entry starts with information about the library, followed by the collection and shelf. The details vary slightly depending on the level of information, but some of the basic information is always the same.
+	
+Use the Locations page in the maintenance application to handle location information.
+
+### Templates
+
+The service needs at least five templates for each of the added languages to display all the location information. Compulsory templates ensure that the service can display the pages under every circumstance. In addition to the compulsory templates, the service may also contain other templates that are used to override the specifications in the compulsory ones. Templates make it possible to use CSS style sheets, and JavaScript or jQuery scripts can be used to create dynamic functions.
+	
+Use the Templates page to handle page templates.
+
+### Library system collection catalogue
+
+After entering the required location information, you must add a link to the service in the library's search interface. The required service parameters are passed as link parameters and include the call number, user interface language, the library’s ISIL identifier, as well as the volume’s status (indicating if the volume is available). A separate collection code may also be used to differentiate between volumes that have the same call number but belong to different collections. Collection codes are not compulsory and are best reserved for cases in which the volume’s collection cannot be identified by the call number alone. If a headword, used to alphabetically shelve the volume, is passed along with the other location information, Location Service is able to separate the headword from the other information and display it to the user separately. The callno parameter indicates the volume’s location, the status parameter whether the volume is available, and the lang parameter the user interface language. Use the collection parameter to add the collection code. The following is an example of a link to Location Service.
+
+´´´
+http://localhost:8080/endpoint/LocationHandler?callno=L Col 001 Smith&status=0&lang=en&owner=FI-TEST
+´´´
+
+The service identifies the following information:
+
+* callno
+  * L = library's location code
+  * Col = collection's location code
+  * 001 = shelf code
+  * Smith = headword
+* status
+  * 0 = the volume is available
+  * 1 = the volume is on loan
+* lang
+  * en = the language of the user interface is English
+* owner
+  * FI-TEST = the ISIL identifier of the library that owns the book
+
+The link added to the search interface must be constructed dynamically when the page containing the link is downloaded, since the information passed as parameters depends on the volume and the user interface language. Links must be constructed and added to the UI in the discovery layer. The procedure may differ greatly depending on the system in use.
+
+The link to Location Service can also be used to pass the parameters displayed in Table 1, some of which are compulsory.
