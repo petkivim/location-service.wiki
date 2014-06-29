@@ -1,4 +1,4 @@
-Prior to deployment new owner and at least one user related to the owner must be added to the Location Service. Only users of type ADMIN are allowed to create, edit and delete owners and users.
+Prior to deployment a new owner and at least one user related to the owner must be added to the Location Service. Only users of type ADMIN are allowed to create, edit and delete owners and users.
  
 Deployment of Location Service consists of two stages: entering the required information in the service and adding the link to the service in the library's search interface. Information is entered through the web browser-based maintenance interface. This does not call for any special technical skills. Except for a few cases, information can be entered in any order, but the order described below is the most convenient.
 
