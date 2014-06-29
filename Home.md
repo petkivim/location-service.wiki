@@ -9,9 +9,9 @@ The Location Service has two user interfaces: One for customers (endpoint) and o
 
 ### Principle of Operation
 
-Location Service is accessed through a link added to the library’s search interface. Some of the location-related information needed by the service is passed to it as link parameters. The service searches its own database for locations corresponding to the data provided and returns the matching location to the user. Except for the link, the service is fully independent of the library system and the search interface, and is thus compatible with any system or interface.
-
 Location Service is based on the SaaS (Software as a Service) approach. The Location Service is a multi-tenant application and it's designed for hosting multiple organizations in a single instance. Its operation can be adapted to the libraries’ needs through user-specific settings without the changes affecting other users.
+
+Location Service is accessed through a link added to the library’s search interface. Some of the location-related information needed by the service is passed to it as link parameters. The service searches its own database for locations corresponding to the data provided and returns the matching location to the user. Except for the link, the service is fully independent of the library system and the search interface, and is thus compatible with any system or interface.
 
 ### Features
 
