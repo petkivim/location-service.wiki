@@ -59,7 +59,7 @@ The service needs at least five templates for each of the added languages to dis
 	
 Use the Templates page to handle page templates.
 
-### Library system collection catalogue
+### Library's search interface
 
 After entering the required location information, you must add a link to the service in the library's search interface. The required service parameters are passed as link parameters and include the call number, user interface language, the library’s ISIL identifier, as well as the volume’s status (indicating if the volume is available). A separate collection code may also be used to differentiate between volumes that have the same call number but belong to different collections. Collection codes are not compulsory and are best reserved for cases in which the volume’s collection cannot be identified by the call number alone. If a headword, used to alphabetically shelve the volume, is passed along with the other location information, Location Service is able to separate the headword from the other information and display it to the user separately. The callno parameter indicates the volume’s location, the status parameter whether the volume is available, and the lang parameter the user interface language. Use the collection parameter to add the collection code. The following is an example of a link to Location Service.
 
@@ -113,3 +113,25 @@ Character | URL encoded
 For example, the Finnish word Työ (“Work”) would take the form “Ty%C3%B6” in the link to Location Service.
 	
 A full list of character encoding is available at: [http://www.utf8-chartable.de/](http://www.utf8-chartable.de/).
+
+### Reserved characters
+
+Some characters have special significance and uses in the URL address syntax. They are called reserved characters and must be URL encoded when used in a meaning other than that defined for the address syntax. The table below lists the reserved characters.
+
+Character | URL encoded
+----------|-------------
+$	  | %24
+%	  | %25
+&	  | %26
++	  | %2B
+;	  | %2C
+/	  | %2F
+:	  | %3A
+;	  | %3B
+=	  | %3D
+?	  | %3F
+@	  | %40
+
+If the characters listed in the table above are used in location information, they must be URL encoded in the link to Location Service.
+	
+For example, shelf “L Col 33+65” must be presented as “L Col 33%2B65” in the Location Service link.
