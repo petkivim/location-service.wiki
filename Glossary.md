@@ -2,6 +2,6 @@
 
 Owners present libraries and organizations that are using the Location Service application. Each library and organization using the Location Service must have its own Owner object in the system. All the other information stored in the system is connected to the Owner object. Adding a new organization to the system is done by creating a new Owner object for the organization.
 
-### User
+#### User
 
 There are three types of users in the Location Service: user, local admin and admin. Users are allowed to access the information related to their own organization. The link between users and organizations is built through an Owner object: each user is linked to a single Owner object at the time, and is allowed to access all the information related to the Owner. Users or local admins can't change the Owner object, only admin users can change their own and other user's Owner object. Local admins have the same rights that the users have, but in addition they are allowed to create new users that are linked to the same Owner that they self are. In other words local admins can create new users for their own organizations. Admin users can create, edit and delete Owners and other users.
