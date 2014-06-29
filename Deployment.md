@@ -84,7 +84,7 @@ The service identifies the following information:
 
 The link added to the search interface must be constructed dynamically when the page containing the link is downloaded, since the information passed as parameters depends on the volume and the user interface language. Links must be constructed and added to the UI in the discovery layer. The procedure may differ greatly depending on the system in use.
 
-The link to Location Service can also be used to pass the parameters displayed in Table 1, some of which are compulsory.
+The link to Location Service can also be used to pass the parameters displayed in table below, some of which are compulsory.
 
 Parameter  | Description | Required
 -----------|-------------|---------
@@ -93,5 +93,23 @@ callno     | Complete information on the location sought. | yes
 lang       | Language code for the user interface language.  | yes
 status     | Status of the volume sought. 0 = The volume is available. 1 = The volume is on loan. The parameter can be left out, in which case it is assumed to have a default value of 0 (available). | no
 owner      | The ISIL identifier of the library that owns the book. | yes
-output     | Format of the output. xml = XML, json = JSON. | no
+output     | Format of the output. html = HTML (default), xml = XML, json = JSON. | no
 
+### Umlauts and special characters
+
+Location Service uses UTF-8 encoding, meaning that the parameters in links to the service must also be UTF-8 encoded. Other encoding will result in problems when using umlauts and other special characters.	
+
+One way to ensure that special characters are displayed correctly is to use URL encoding. Table below lists the URL encoding of special characters when using UTF-8.
+
+Character | URL encoded
+----------|-------------
+Ä	  | %C3%84
+ä         | %C3%A4
+Ö         | %C3%96
+ö         | %C3%B6
+Å         | %C3%85
+å         | %C3%A5
+	
+For example, the Finnish word Työ (“Work”) would take the form “Ty%C3%B6” in the link to Location Service.
+	
+A full list of character encoding is available at: [http://www.utf8-chartable.de/](http://www.utf8-chartable.de/).
