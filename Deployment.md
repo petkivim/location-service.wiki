@@ -63,9 +63,9 @@ Use the Templates page to handle page templates.
 
 After entering the required location information, you must add a link to the service in the library's search interface. The required service parameters are passed as link parameters and include the call number, user interface language, the library’s ISIL identifier, as well as the volume’s status (indicating if the volume is available). A separate collection code may also be used to differentiate between volumes that have the same call number but belong to different collections. Collection codes are not compulsory and are best reserved for cases in which the volume’s collection cannot be identified by the call number alone. If a headword, used to alphabetically shelve the volume, is passed along with the other location information, Location Service is able to separate the headword from the other information and display it to the user separately. The callno parameter indicates the volume’s location, the status parameter whether the volume is available, and the lang parameter the user interface language. Use the collection parameter to add the collection code. The following is an example of a link to Location Service.
 
-´´´
+```
 http://localhost:8080/endpoint/LocationHandler?callno=L Col 001 Smith&status=0&lang=en&owner=FI-TEST
-´´´
+```
 
 The service identifies the following information:
 
@@ -73,7 +73,7 @@ The service identifies the following information:
   * L = library's location code
   * Col = collection's location code
   * 001 = shelf code
-  * Smith = headword
+  * Smith = main word
 * status
   * 0 = the volume is available
   * 1 = the volume is on loan
@@ -85,3 +85,13 @@ The service identifies the following information:
 The link added to the search interface must be constructed dynamically when the page containing the link is downloaded, since the information passed as parameters depends on the volume and the user interface language. Links must be constructed and added to the UI in the discovery layer. The procedure may differ greatly depending on the system in use.
 
 The link to Location Service can also be used to pass the parameters displayed in Table 1, some of which are compulsory.
+
+Parameter  | Description | Required
+-----------|-------------|---------
+collection | Collection code.  | no
+callno     | Complete information on the location sought. | yes
+lang       | Language code for the user interface language.  | yes
+status     | Status of the volume sought. 0 = The volume is available. 1 = The volume is on loan. The parameter can be left out, in which case it is assumed to have a default value of 0 (available). | no
+owner      | The ISIL identifier of the library that owns the book. | yes
+output     | Format of the output. xml = XML, json = JSON. | no
+
