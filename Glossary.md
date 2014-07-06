@@ -9,3 +9,15 @@ There are three types of users in the Location Service: user, local admin and ad
 #### Location
 
 Locations represent libraries, collections and shelves stored in the system. The information is arranged hierarchically, with libraries at the lowest level, collections at the middle level and shelves at the top level. Libraries can have multiple collections, and each collection must belong to one library. Collections can have multiple shelves, and each shelf must belong to one collection.
+
+#### Language
+
+Language objects represent languages supported by the endpoint UI, which enables the service to be implemented in any language. The number of languages is unrestricted. The language of the endpoint UI to be used is passed as URL parameter (_lang_).
+
+#### Image
+
+#### Map
+
+#### Subject Matter
+
+#### Template
