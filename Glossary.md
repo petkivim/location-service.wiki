@@ -14,10 +14,17 @@ Locations represent libraries, collections and shelves stored in the system. The
 
 Language objects represent languages supported by the endpoint UI, which enables the service to be implemented in any language. The number of languages is unrestricted. The language of the endpoint UI to be used is passed as URL parameter (_lang_).
 
-#### Image
+#### Images and Maps
 
+Images and maps represent image files uploaded to the application or links pointing to images stored in external web servers. Images and maps are primarily displayed in connection with location information and they can be linked to all locations in the application.
 #### Map
 
 #### Subject Matter
 
+Subject matters are used to describe collections and shelves, and can be defined in any language entered in the system.
+
 #### Template
+
+Templates are used to define the layout and content of pages displayed to users at the level of library, collection or individual shelf. If you define a template for an entire collection – or all of the library’s collections – you need not create a template for each shelf. If required, you may nevertheless create a unique template for a collection or shelf, which is used only for that particular location. If the library has several branches, and each has its own location code, you can also define templates for them – either individually or as a group.
+
+Templates may contain HTML and JavaScript code, as well as application specific tags, which give access to the information retrieved from the database. Since the layout of templates is defined in CSS style sheets, changes can be made easily and flexibly.
