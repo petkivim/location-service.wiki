@@ -20,7 +20,7 @@ Images and maps represent image files uploaded to the application or links point
 
 #### Subject Matter
 
-Subject matters are used to describe collections and shelves, and can be defined in any language entered in the system.
+Subject matters are used to describe collections and shelves, and can be defined in any language entered in the system. A subject matter entry includes at least one descriptive word and the language of the subject matter.
 
 #### Template
 
