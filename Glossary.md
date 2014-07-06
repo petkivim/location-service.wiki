@@ -1,6 +1,6 @@
 #### Owner
 
-Owners present libraries and organizations that are using the Location Service application. Each library and organization using the Location Service must have its own Owner object in the system. All the other information stored in the system is connected to the Owner object. Adding a new organization to the system is done by creating a new Owner object for the organization.
+Owners represent libraries and organizations that are using the Location Service application. Each library and organization using the Location Service must have its own Owner object in the system. All the other information stored in the system is connected to the Owner object. Adding a new organization to the system is done by creating a new Owner object for the organization.
 
 #### User
 
