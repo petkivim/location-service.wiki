@@ -17,7 +17,6 @@ Language objects represent languages supported by the endpoint UI, which enables
 #### Images and Maps
 
 Images and maps represent image files uploaded to the application or links pointing to images stored in external web servers. Images and maps are primarily displayed in connection with location information and they can be linked to all locations in the application.
-#### Map
 
 #### Subject Matter
 
