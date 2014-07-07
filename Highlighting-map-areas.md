@@ -196,7 +196,7 @@ Table 2 presents the plugin settings that can be edited during initialisation.
                 <p>iconPath</p>
               </td>
               <td>
-                <p>You may also use an image file uploaded to Location Service. Images are loaded through the [[Images and Maps]] section. If you use an uploaded image, enter its location in the following format: owners/FI-TEST/images/icon.png, and replace FI-TEST with the ISIL identifier of your library. Do not specify the <em>icon</em> setting when using an uploaded icon.</p>
+                <p>You may also use an image file uploaded to Location Service. Images are loaded through the [[Images and Maps]] section. If you use an uploaded image, enter its location in the following format: owners/TEST/images/icon.png, and replace TEST with the owner code of your organization. Do not specify the <em>icon</em> setting when using an uploaded icon.</p>
               </td>
               <td>
                 <p> </p>
@@ -381,7 +381,7 @@ $(window).load( function() {
   $.AnimateAreas({
     'repeatCount' : 5,
     'leaveIconVisible' : true,
-    'iconPath' : 'owners/FI-TEST/images/icon.png',
+    'iconPath' : 'owners/TEST/images/icon.png',
     'iconWidth': 24,
     'iconHeight':24
   });
@@ -415,7 +415,7 @@ To deploy a plugin, you must include in the template the jQuery library, the plu
   <head>
   <script type="text/javascript" src="scripts/jquery-1.7.1.min.js"></script>
   <script type="text/javascript" src="scripts/plugins/animate-areas.js"></script>
-  <script type="text/javascript" src="owners/FI-TEST/scripts/areas.js"></script>
+  <script type="text/javascript" src="owners/TEST/scripts/areas.js"></script>
   </head>
   ```
 9. Click **Save** to save the changes.
