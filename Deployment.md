@@ -31,7 +31,7 @@ Code: it
 Name: Italian
 ```
 
-**The value of the lang parameter passed in the link to Location Service, which was added in the collection catalogue, must be one of the language codes defined in the system.** If you change the language code you must also update it in the collection catalogue link.
+**The value of the lang parameter passed in the link to Location Service, which is added in the search interface, must be one of the language codes defined in the system.** If you change the language code you must also update it in the search interface link.
 
 It is also possible to edit and delete languages. To delete a language, ensure that no template, subject matter, location description or other similar information has been linked to it in the system.
 
