@@ -394,8 +394,8 @@ Plugin use is page-specific, meaning that deployment measures must be repeated i
 
 To deploy a plugin, you must include in the template the jQuery library, the plugin and the plugin initialisation script.
 
-1. Navigate to the Templates section in the maintenance interface..
-2. Create the initialisation script by entering its name in the Add new script field and click Add.
+1. Navigate to the **Templates** section in the maintenance interface.
+2. Create the initialisation script by entering its name in the **Add new script** field and click **Add**.
   * **NB!** The initialisation script needs to be created only once, if the same plugin settings will be used in all the different templates. In other words, the script can be included in several templates; separate initialisation scripts are not needed for different templates. If you want to use an existing initialisation script, move to step 6.
 3. Open the script in the editing view.
 4. Copy the following code to the script.
@@ -406,10 +406,10 @@ To deploy a plugin, you must include in the template the jQuery library, the plu
   });
   ```
 
-5. Click Save & Close.
-6. Choose the language in the Languages menu.
+5. Click **Save & Close**.
+6. Choose the language in the **Languages** menu.
 7. Open the template in the editing view.
-8. In the template’s head section, add links to the jQuery library, the plugin and the script you created or edited. **NB! Follow this exact order!**
+8. In the template’s **head** section, add links to the jQuery library, the plugin and the script you created or edited. **NB! Follow this exact order!**
   * You can easily add links by using the jQuery, Plugins and Scripts sections in the left-hand side menu.
   ```
   <head>
@@ -418,7 +418,7 @@ To deploy a plugin, you must include in the template the jQuery library, the plu
   <script type="text/javascript" src="owners/FI-TEST/scripts/areas.js"></script>
   </head>
   ```
-9. Click Save to save the changes.
+9. Click **Save** to save the changes.
 10. The plugin has now been added to the template, and it can be tested by searching for a location that uses the template.
 
 ### 3. Layout
