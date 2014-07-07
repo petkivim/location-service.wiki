@@ -1,4 +1,4 @@
-This document is about deploying the Location Service, and it's targeted for libraries that are running their own instance and using a hosted service alike.
+This document is about deploying the Location Service, and it's targeted for organizations that are both running their own instance and using a hosted service.
 
 ### Prior to Deployment
 
