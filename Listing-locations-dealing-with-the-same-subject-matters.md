@@ -92,7 +92,7 @@ Table 2 presents the plugin settings that can be edited during initialisation.
               <td>
                 <p>owner</p>
               </td>
-              <td>The ISIL identifier of the user’s own library.</td>
+              <td>The owner code of the user’s own organization.</td>
               <td>
                 <p>-</p>
               </td>
