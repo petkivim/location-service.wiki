@@ -208,3 +208,29 @@ The Libraries column lists all the libraries entered in the service, the Collect
 **Example:** In Figure 4, the user is creating a shelf-level template for shelf 004 in the Main Collection of the Main Library. In the list at the top of the page, the user first selects Shelf as the level, and then clicks on Main Collection under Libraries. A list of the selected library’s collections is now displayed under Collections, and the user selects Main collection. After the collection has been selected, a list of its shelves is displayed under Shelves. The user selects shelf 004. The Template field now displays the text ‘L Col 004’, which consists of the selected location codes and indicates the location that the newly created template relates to. The level of the template is determined by the choice made in the list at the top of the page. The Main Library’s location code is ‘L’, the Main Collection’s location code is ‘Col’, and the shelf code is 004. Put together, the codes form the text ‘L Col 004’ displayed in the Template field. To create a template common to all the shelves in the Main Collection, you would proceed as described above, except for selecting the shelf. In this case, the Template field would display the text ‘L Col’. If you wanted to create a template common to all the shelves in all of the Main Library’s collections, you would also leave the collection unselected. The Template field would then simply display the Main Library’s location code, ‘L’.
 
 **NB!** The Template field indicates the name of the template and always consists of location codes. However, some locations may not have a code assigned to them. In such cases, selecting a location does not change the content of the Template field. If, for example, the library and collection in the example above did not have a location code, the Template field would remain empty until the selection of the shelf. The final value of the field would be ‘004’.
+
+Instructions for creating different types of templates:
+
+* [[Creating a library template]]
+* [[Creating a template shared by all the collections of a specific library]]
+* [[Creating a template for a specific collection]]
+* [[Creating a template shared by all the shelves in a specific library]]
+* [[Creating a template for all the shelves in a specific collection]]
+* [[Creating a template for a specific shelf]]
+* [[Creating a template that is not bound to a location]]
+
+#### 2.1 Include collection code setting
+
+The **Include collection code** checkbox at the top of the **Add template** view in Figure 4 is related to the **Collection code** field in the collection information. If you select the checkbox, the Collection code defined in collection- and shelf-level templates will be added to the name of the template, allowing for unique templates to be defined for locations with the same signum. The Collection code is displayed after the name of the template, formed by the location codes of the library, collection and shelf selected in the **Template** field. If no Collection code is associated with the selected location, this checkbox has no impact on the name of the template. If the library’s collections have no overlapping signums, there is no need to use the **Include collection** code setting.
+
+**Example:** Library L has two collections, e.g., a textbook collection and a general collection, which contain overlapping signums, such as L001. However, a shelf-level template needs to be created for each collection so that information specific to either of the two collections can be included in the template. The code of the textbook collection, “texcol”, and that of the general collection, “gencol”, have been entered in the **Collection code** field of each collection. When creating shelf-level templates, you must select the Include collection code checkbox. This will display the code of the selected collection at the end of the template name. The template will now be used only for shelves in the selected collection. If you do not select the **Include collection code** checkbox, the template will be used for shelves in both the textbook and general collections. This is because the signums of the shelves in both collections are identical, as are the names of the templates if they do not contain the collection code. If a library has collections with overlapping signums, some of the collections can be assigned templates with the Include collection code selected, while using a shared template for the other collections.
+
+#### 2.2 Renaming
+
+To rename a template, select it in the **Templates** menu and click the **Rename** button to the right of the menu. This displays the **Rename template** view, which is otherwise identical to that shown in Figure 4 except for the heading. Use this view to rename the template. Renaming is based on the same principles applied in the creation of a new template.
+
+#### 2.3 Including a template in another template
+
+Templates that are not linked to a specific location can be included in other templates. This means that the content of the included template becomes a part of the other template. Templates included in others may contain Location Service tags and HTML or JavaScript code. The template content will be added to the selected place on the page. To include a template, first select it in the left-hand side **Includes** list, which contains all the templates available for inclusion. The system will add a tag that includes the selected template to the other template.
+
+[[Creating a template that is not bound to a location]].
