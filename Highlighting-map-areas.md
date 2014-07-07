@@ -278,3 +278,185 @@ Table 2 presents the plugin settings that can be edited during initialisation.
             </tr>
           </tbody>
         </table>
+_Table 2. Plugin settings._
+
+ <table>
+          <tbody>
+            <tr>
+              <th>
+                <p>Ikonin koodi</p>
+              </th>
+              <th>
+                <p>Kuva</p>
+              </th>
+              <th>
+                <p>Koko pikseleinä</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p>arrow_red</p>
+              </td>
+              <td>
+<img src="https://raw.githubusercontent.com/petkivim/location-service/master/src/endpoint/src/main/webapp/icons/arrow_red.png" />
+              </td>
+              <td>
+                <p>32x32</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>arrow_yellow</p>
+              </td>
+              <td>
+<img src="https://raw.githubusercontent.com/petkivim/location-service/master/src/endpoint/src/main/webapp/icons/arrow_yellow.png" />
+              </td>
+              <td>
+                <p>32x32</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>arrow_orange</p>
+              </td>
+              <td>
+<img src="https://raw.githubusercontent.com/petkivim/location-service/master/src/endpoint/src/main/webapp/icons/arrow_orange.png" />
+              </td>
+              <td>
+                <p>32x32</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>arrow_green</p>
+              </td>
+              <td>
+<img src="https://raw.githubusercontent.com/petkivim/location-service/master/src/endpoint/src/main/webapp/icons/arrow_green.png" />
+              </td>
+              <td>
+                <p>32x32</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>marker</p>
+              </td>
+              <td>
+<img src="https://raw.githubusercontent.com/petkivim/location-service/master/src/endpoint/src/main/webapp/icons/marker.png" />
+              </td>
+              <td>
+                <p>32x32</p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+_Table 3. Icons provided with the plugin._
+
+#### 1.1 Initialisation
+
+Initialisation of plugin with default settings:
+
+```
+$(window).load( function() {
+  $.AnimateAreas();
+});
+```
+
+Example of plugin initialisation with modified settings:
+
+```
+$(window).load( function() {
+  $.AnimateAreas({
+    'repeatCount' : 3,
+    'leaveIconVisible': true,
+    'level' : 'shelf'
+  });
+});
+```
+
+Example of plugin initialisation with modified settings when using an uploaded icon of 24x24 pixels in size:
+
+```
+$(window).load( function() {
+  $.AnimateAreas({
+    'repeatCount' : 5,
+    'leaveIconVisible' : true,
+    'iconPath' : 'owners/FI-TEST/images/icon.png',
+    'iconWidth': 24,
+    'iconHeight':24
+  });
+});
+```
+
+### 2. Deployment
+
+Plugin use is page-specific, meaning that deployment measures must be repeated in all the templates in which the plugin is to be used.
+
+To deploy a plugin, you must include in the template the jQuery library, the plugin and the plugin initialisation script.
+
+1. Navigate to the Templates section in the maintenance interface..
+2. Create the initialisation script by entering its name in the Add new script field and click Add.
+  * **NB!** The initialisation script needs to be created only once, if the same plugin settings will be used in all the different templates. In other words, the script can be included in several templates; separate initialisation scripts are not needed for different templates. If you want to use an existing initialisation script, move to step 6.
+3. Open the script in the editing view.
+4. Copy the following code to the script.
+  ```
+  $(window).load( function() {
+    $.AnimateAreas();
+  });
+  ```
+5. Click Save & Close.
+6. Choose the language in the Languages menu.
+7. Open the template in the editing view.
+8. In the template’s head section, add links to the jQuery library, the plugin and the script you created or edited. **NB! Follow this exact order!**
+  * You can easily add links by using the jQuery, Plugins and Scripts sections in the left-hand side menu.
+  ```
+  <head>
+  <script type="text/javascript" src="scripts/jquery-1.7.1.min.js"></script>
+  <script type="text/javascript" src="scripts/plugins/animate-areas.js"></script>
+  <script type="text/javascript" src="owners/FI-TEST/scripts/areas.js"></script>
+  </head>
+  ```
+9. Click Save to save the changes.
+10. The plugin has now been added to the template, and it can be tested by searching for a location that uses the template.
+
+### 3. Layout
+
+The layout details of icons used by the plugin can be edited by referencing the values of class attributes in the CSS style sheet. Table 4 describes the values of the icons’ class attributes at different levels. **NB! To change the size of the icon, do not use the CSS style sheet, but the iconWidth and iconHeight plugin settings.**
+
+<table>
+          <tbody>
+            <tr>
+              <th>
+                <p>Level</p>
+              </th>
+              <th>
+                <p>Class attribute</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p>library</p>
+              </td>
+              <td>
+                <p>marker_library</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>collection</p>
+              </td>
+              <td>
+                <p>marker_collection</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>shelf</p>
+              </td>
+              <td>
+                <p>marker_shelf</p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+_Table 4. The values of the icons’ class attributes at different levels._
