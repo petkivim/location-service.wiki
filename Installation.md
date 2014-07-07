@@ -50,7 +50,7 @@ rm solr.war
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
 <Context path="/solr">
-	<Environment name="solr/home" type="java.lang.String" value="C:/Users/dinky/Documents/Tmp/solr-data/solr-data" override="true" />
+	<Environment name="solr/home" type="java.lang.String" value="/usr/local/solr-data" override="true" />
 	<Environment name="user.language" type="java.lang.String" value="fi" override="true" />
 	<Environment name="user.country" type="java.lang.String" value="FI" override="true" />
 	<!-- If Tomcat is behind a proxy, e.g. Apache, the IP must be read from the X-Forwarded-For header -->
@@ -171,7 +171,13 @@ postgresql-9.1-901.jdbc4.jar
 
 ### Running the application
 
-Run Tomcat. Below there are the default URLs of the applications. The default username for the Admin application is "admin" and password "ChangeMe". It's strongly recommended to change the password immediately.
+Before starting Tomcat ensure the JAVA_OPTS has the following memory settings:
+
+```
+JAVA_OPTS="-Xms512m -Xmx768m -XX:PermSize=512m -XX:MaxPermSize=512m"
+```
+
+Start Tomcat. Below there are the default URLs of the applications. The default username for the Admin application is "admin" and password "ChangeMe". It's strongly recommended to change the password immediately.
 
 * Solr
   * [http://localhost:8080/solr/](http://localhost:8080/solr/)
