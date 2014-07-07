@@ -20,7 +20,7 @@ The information in Location Service is kept up to date with the maintenance inte
             </tr>
             <tr>
               <td>
- Images and Maps
+ [[Images and Maps]]
               </td>
               <td>
                 <p>Add, edit and delete information related to images and maps.</p>
