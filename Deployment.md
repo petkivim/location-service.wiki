@@ -16,7 +16,7 @@ The best way to begin entering information is to [[create a default template|Tem
 
 ### Languages
 
-[[Languages]] are best added at the very beginning, since many other phases involve language-specific information. Languages may be added at a later stage, but this means that information related to the languages must be entered separately for subject matters, locations and templates. No restrictions apply to the number of languages used.
+[[Languages]] are best added at the very beginning, since many other phases involve language-specific information. Languages may be added at a later stage, but this means that information related to the languages must be entered separately for [[subject matters|Subject Matters]], [[locations|Locations]] and [[templates|Templates]]. No restrictions apply to the number of languages used.
 
 It is very easy to add languages: you simply enter the appropriate language code and name. Select the Create templates option if the obligatory language-specific templates are to be automatically created when adding a language. Examples:
 
@@ -37,7 +37,7 @@ It is also possible to edit and delete languages. To delete a language, ensure t
 
 ### Subject Matters
 
-[[Subject matters|Subject Matters]] are used as a means to describe collections and shelves, and can be defined in any [[language|Languages]] entered into the system. A subject matter entry includes at least one descriptive word and the language of the subject matter. Subject matters are linked to locations when adding or modifying a location. Subject matters included in the service can be freely edited later, and the changes will be automatically displayed for all the locations to which the subject matter has been linked. A subject matter can be deleted if it is not linked to a location.
+[[Subject matters|Subject Matters]] are used as a means to describe [[collections|Locations#3-collections]] and [[shelves|Locations#4-shelves]], and can be defined in any [[language|Languages]] entered into the system. A [[subject matter|Subject Matters]]  entry includes at least one descriptive word and the language of the subject matter. Subject matters are linked to [[locations|Locations]] when adding or modifying a location. Subject matters included in the service can be freely edited later, and the changes will be automatically displayed for all the locations to which the subject matter has been linked. A subject matter can be deleted if it is not linked to a location.
 	
 Functionalities related to subject matters can be found through the Subject Matters page in the maintenance application.
 
