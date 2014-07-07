@@ -1,3 +1,5 @@
+This document is about installing the Location Service software, and it's targeted for organizations that want to host their own instance and/or offer a hosted service to other organizations.
+
 ### Software Requirements
 
 * Linux or Windows
