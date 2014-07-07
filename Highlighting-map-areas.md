@@ -399,11 +399,13 @@ To deploy a plugin, you must include in the template the jQuery library, the plu
   * **NB!** The initialisation script needs to be created only once, if the same plugin settings will be used in all the different templates. In other words, the script can be included in several templates; separate initialisation scripts are not needed for different templates. If you want to use an existing initialisation script, move to step 6.
 3. Open the script in the editing view.
 4. Copy the following code to the script.
+
   ```
   $(window).load( function() {
     $.AnimateAreas();
   });
   ```
+
 5. Click Save & Close.
 6. Choose the language in the Languages menu.
 7. Open the template in the editing view.
