@@ -178,7 +178,7 @@ To deploy a plugin, you must include in the template the jQuery library, the plu
 7. Open the script in the editing view.
 8. Copy the following code to the script.
   * Replace the links text on the second line with the value defined for the id attribute in the ```<div>``` element.
-  * **Replace TEST defined for the owner parameter on the third line with the ISIL identifier of your organization**.
+  * **Replace TEST defined for the owner parameter on the third line with the owner code of your organization**.
 
   ```
   $(document).ready( function() {
@@ -195,7 +195,7 @@ To deploy a plugin, you must include in the template the jQuery library, the plu
   <head>
     <script type="text/javascript" src="scripts/jquery-1.7.1.min.js"></script>
     <script type="text/javascript" src="scripts/plugins/link-subject-matters.js"></script>
-    <script type="text/javascript" src="owners/FI-TEST/scripts/subjects.js"></script>
+    <script type="text/javascript" src="owners/TEST/scripts/subjects.js"></script>
   </head>
   ```
 12. Click **Save** to save the changes.
