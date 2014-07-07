@@ -1363,3 +1363,98 @@ The template determines which tags are available. When working with templates, t
 
 _Figure 4. Tags available for a library-level template._
 
+### 4. Style sheets
+
+The layout of templates is best defined in a separate CSS style sheet to ensure that the layout can be edited as easily and flexibly as possible. If a style sheet is used by several templates, changes made to it immediately show in all of them. The style sheet used in a template is defined in the **head** section.
+
+The service includes one default style sheet, and others can be created freely. This allows for the creation of different style sheets for different types of templates or for templates in different languages. You can freely edit all style sheets, as well as delete style sheets you created. The default style sheet is the only one that cannot be deleted. You may find the colour selector shown in the editor in Figure 5 useful when editing style sheets. The selector displays the hexadecimal value of the chosen colour. Display the colour selector by clicking the colour palette above the **Save** button.
+
+![](https://wiki.helsinki.fi/download/attachments/85502648/templates_12.png?version=1&modificationDate=1332677970619&api=v2)
+
+_Figure 5. Using the colour selector to edit style sheets._
+
+To use a style sheet in a template, add a link to the style sheet to the template’s **head** section. A single template may have several style sheets, in which case a link must be added for each of them. It is very easy to add links, since the system generates links to style sheets on the user’s behalf. Select the style sheet you wish to add from the **Css files** list, which includes all the available style sheets, on the left-hand side of the window. The system then adds a style sheet link to the template. Before adding a link, place the cursor where you want to add the link on the template. The default style sheet is listed as Default, while the others are listed by the name given to them at the time they were created.
+
+![](https://wiki.helsinki.fi/download/attachments/85502648/templates_16.png?version=2&modificationDate=1354782663760&api=v2)
+
+**Figure 6. Css files list.**
+
+The following example shows a link to the default style sheet, with TEST representing the owner code of the organization. **NB! TEST must be replaced with the organization’s own owner code.** 
+
+```
+<link rel="stylesheet" href="owners/TEST/style.css" type="text/css" media="screen" />
+```
+
+#### 4.1 Creating a new style sheet
+
+![](https://wiki.helsinki.fi/download/attachments/85502648/templates_14.png?version=1&modificationDate=1332685744994&api=v2)
+
+_Figure 7. Creating a new style sheet._
+
+1. Write the name of the new style sheet in the **Add new style sheet** field. **NB!** Do not include the .css extension, since it will be added to the file name automatically.
+2. Click the **Add** button.
+3. Location Service displays a notification of the success or failure of the operation.
+4. A successfully created style sheet is available for selection in the **Style sheets** drop-down menu.
+
+**NB!** The most likely reason for failure is that a style sheet with the same name already exists.
+
+### 5. Scripts
+
+The static layout of pages displayed to users is based on templates and style sheets. Scripts can be used to make pages more dynamic and to change their layout based on users’ actions.
+
+Location Service contains a few pre-defined scripts, or plugins, as well as the functions needed to create and save scripts. You can add scripts directly to templates or create JavaScript files (identified by the .js extension). To include files in templates, add a link to the file containing the script to the template’s head section. Location Service contains a copy of the jQuery library. In addition, the library is offered by numerous public servers that are available online and can be freely linked to.
+
+It is very easy to include the jQuery library and your own scripts in templates: the editor used for templates offers all the functionality required. If, however, the files are not stored in Location Service, you must include them (i.e., add the links to them) manually. You can easily add scripts and the jQuery library to a template by using the menu on the left-hand side. Your own scripts are listed under the Scripts heading and the jQuery library under the jQuery heading. On the template, place the cursor where you want to make the addition, and click the appropriate script in the menu.
+
+![](https://wiki.helsinki.fi/download/attachments/85502648/templates_17.png?version=2&modificationDate=1354782663767&api=v2)
+
+_Figure 8. Adding a link to a script or the jQuery library to a template._
+
+The following example illustrates links to the jQuery library (included in Location Service) and to a user-created script.js file in the template’s head section.
+
+```
+<script type="text/javascript" src="scripts/jquery-latest.min.js"></script>
+<script type="text/javascript" src="owners/TEST/scripts/script.js"></script>
+```
+
+As the jQuery library develops and new versions come out, the number of versions offered by Location Service will also change. Older versions remain in the service, available for use, even if a new version is released. You can also link to a specific library version, as shown below.
+
+```
+<script type="text/javascript" src="scripts/jquery-1.7.1.min.js"></script>
+```
+
+Another option is to automatically link to the latest version, as shown below.
+
+```
+<script type="text/javascript" src="scripts/jquery-latest.min.js"></script>
+```
+
+When linking directly to the latest version, keep in mind that some of the techniques in older versions may not work the same way in newer versions. Scripts should therefore be tested in different versions before migrating changes into production.
+
+#### 5.1 Creating a new script
+
+![](https://wiki.helsinki.fi/download/attachments/85502648/templates_15.png?version=1&modificationDate=1332685820248&api=v2)
+
+_Figure 9. Creating a new script._
+
+1. Enter the name of the script in the **Add new script** field. **NB!** Do not include the .js extension, since it will be added to the file name automatically.
+2. Click the Add button.
+3. Location Service displays a notification of the success or failure of the operation.
+4. A successfully created script is available for use in the **Scripts** drop-down menu.
+
+**NB!** The most likely reason for failure is that a script with the same name already exists.
+
+### 6. Plugins
+
+In Location Service, templates can include JavaScript/jQuery plugins available to all users. Plugins are used, among other things, to add dynamic functionality to pages displayed to users. Examples of such functionality include the creation of a list of locations dealing with the same subject matter. A list of plugins offered by the service is displayed under the Plugins heading to the left of the editing view. New plugins are added to the service as requested by users.
+
+![](https://wiki.helsinki.fi/download/attachments/85502648/templates_18.png?version=2&modificationDate=1354782663774&api=v2)
+
+_Figure 10. Plugins menu._
+
+The use of plugins is defined for individual templates, which means that the same plugins do not need to be used in all the templates. To implement a plugin, include the jQuery library and the plugin in the template’s head section in the same way you would with your own scripts. Implementation also calls for plugin-specific measures, which are described in greater detail in connection with each plugin.
+
+Available plugins:
+
+* [[Highlighting map areas]]
+* [[Listing locations dealing with the same subject matters]]
