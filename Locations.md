@@ -304,7 +304,7 @@ To add a Google Map to Location Service, save the map link in the Images and Map
 
 Instead of storing the map in Location Service or the Google Maps service, you can also use it by adding a $GOOGLE_MAP tag to [[templates|Templates]]. The address of the map location is passed as a tag parameter, which means the displayed map is not selected on the basis of location information, as usual, but by the $GOOGLE_MAP tag added to the [[template|Templates]] used by the location. A map linked to Location Service in this way can be edited in the same way as any other map stored in the service. You can also use parameters to define a zoom level for the map, the language of the Google Maps user interface and the addition of a link to the Google Maps service.
 
-### Deleting locations
+### 6. Deleting locations
 
 To delete a location, navigate to the Locations page and click the **Delete** button on the right to delete the selected location. Any other locations linked to the deleted location will also be deleted. For example, deleting a library will also delete any collections and shelves linked to it.
 
