@@ -28,7 +28,7 @@ The information in Location Service is kept up to date with the maintenance inte
             </tr>
             <tr>
               <td>
-Languages
+[[Languages]]
               </td>
               <td>
                 <p>Add, edit and delete information related to languages.</p>
@@ -36,7 +36,7 @@ Languages
             </tr>
             <tr>
               <td>
-Templates
+[[Templates]]
               </td>
               <td>
                 <p>Add, edit and delete templates, style sheets and scripts.</p>
@@ -44,7 +44,7 @@ Templates
             </tr>
             <tr>
               <td>
-Subject Matters
+[[Subject Matters]]
               </td>
               <td>
                 <p>Add, edit and delete information related to subject matters.</p>
@@ -52,7 +52,7 @@ Subject Matters
             </tr>
             <tr>
               <td>
-Statistics
+[[Statistics]]
               </td>
               <td>
                 <p>Usage statistics.</p>
@@ -67,7 +67,7 @@ Statistics
             </tr>
             <tr>
               <td>
-Account
+[[Account]]
               </td>
               <td>
                 <p>View and update user ID information, such as passwords.</p>
