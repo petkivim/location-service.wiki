@@ -1,6 +1,3 @@
-Use templates to define the layout and content of pages displayed to users at the level of library, collection or individual shelf. If you define a template for an entire collection – or all of the library’s collections – you need not create a template for each shelf. If required, you may nevertheless create a unique template for a collection or shelf, which is used only for that particular location. If the library has several checkout counters, and each has its own location code, you can also define templates for them – either individually or as a group.
-
-Templates may contain HTML and JavaScript code, as well as Location Service tags, which give access to the information retrieved from the database. Since the layout of templates is defined in CSS style sheets, changes can be made easily and flexibly.
 
 ### Table of contents
 
@@ -16,6 +13,10 @@ Templates may contain HTML and JavaScript code, as well as Location Service tags
 * 5. [Scripts](Templates#5-scripts)
   * 5.1 [Creating a new script](Templates#51-creating-a-new-script)
 * 6. [Plugins](Templates#6-plugins)
+
+Use templates to define the layout and content of pages displayed to users at the level of library, collection or individual shelf. If you define a template for an entire collection – or all of the library’s collections – you need not create a template for each shelf. If required, you may nevertheless create a unique template for a collection or shelf, which is used only for that particular location. If the library has several checkout counters, and each has its own location code, you can also define templates for them – either individually or as a group.
+
+Templates may contain HTML and JavaScript code, as well as Location Service tags, which give access to the information retrieved from the database. Since the layout of templates is defined in CSS style sheets, changes can be made easily and flexibly.
 
 ### 1. Compulsory templates
 
