@@ -1,8 +1,8 @@
-This document is about deploying the Location Service, and it's targeted for libraries that are running their own instance or that using a hosted service.
+This document is about deploying the Location Service, and it's targeted for libraries that are running their own instance and using a hosted service alike.
 
 ### Prior to Deployment
 
-Prior to deployment a new owner and at least one user related to the owner must be added to the Location Service. Only users of type ADMIN are allowed to create, edit and delete owners and users. If you're using a hosted service, the host must complete this step before proceeding to the next steps.
+Prior to deployment a new owner and at least one user related to the owner must be added to the Location Service. Only users of type ADMIN are allowed to create, edit and delete owners and users. If you're using a hosted service, the service host must complete this step before proceeding to the next steps.
  
 ### General
 
