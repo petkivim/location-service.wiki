@@ -150,7 +150,7 @@ Location details vary slightly depending on the level at which information is en
         </table>
 _Table 1. Basic information common to all levels._
 
-_"The Staff note 1 and 2 fields are used for staff comments. They are not available in [[templates|Templates]]. However, the content of the fields can be displayed by performing a search in the [[Exporter interface|Exporter]], which means the comments are ultimately available to everyone. The search interface also makes it possible for these fields to be searched."_
+_"The Staff note 1 and 2 fields are used for staff comments. They are not available in [[templates|Templates]]. However, the content of the fields can be displayed by performing a search in the [[Exporter interface|Exporter Interface]], which means the comments are ultimately available to everyone. The search interface also makes it possible for these fields to be searched."_
 
 ### 2. Libraries
 
