@@ -10,7 +10,7 @@ Deployment of Location Service consists of two stages: entering the required inf
 
 Deployment concludes with the addition of the Location Service link in the library system’s collection catalogue. This is best done after all the required information has been entered.
 
-### <a name="default template"></a>Default template
+### Default template
 
 The best way to begin entering information is to create a default template (System template), since it allows for language-specific obligatory templates to be easily created when adding languages. Add the basic HTML page structure to the default template so that users need not write it every time they create a new template.
 
