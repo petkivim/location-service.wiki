@@ -284,13 +284,13 @@ _Table 2. Plugin settings._
           <tbody>
             <tr>
               <th>
-                <p>Ikonin koodi</p>
+                <p>Code</p>
               </th>
               <th>
-                <p>Kuva</p>
+                <p>Icon</p>
               </th>
               <th>
-                <p>Koko pikseleinä</p>
+                <p>Size in pixels</p>
               </th>
             </tr>
             <tr>
