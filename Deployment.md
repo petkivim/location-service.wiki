@@ -1,5 +1,11 @@
-Prior to deployment a new owner and at least one user related to the owner must be added to the Location Service. Only users of type ADMIN are allowed to create, edit and delete owners and users.
+This document is about deploying the Location Service, and it's targeted for libraries that are running their own instance or that using a hosted service.
+
+### Prior to Deployment
+
+Prior to deployment a new owner and at least one user related to the owner must be added to the Location Service. Only users of type ADMIN are allowed to create, edit and delete owners and users. If you're using a hosted service, the host must complete this step before proceeding to the next steps.
  
+### General
+
 Deployment of Location Service consists of two stages: entering the required information in the service and adding the link to the service in the library's search interface. Information is entered through the web browser-based maintenance interface or through admin module's REST API. The use of maintenance interface does not call for any special technical skills. Except for a few cases, information can be entered in any order, but the order described below is the most convenient.
 
 Deployment concludes with the addition of the Location Service link in the library system’s collection catalogue. This is best done after all the required information has been entered.
