@@ -139,7 +139,7 @@ Initialisation of plugin with default settings:
 ```
 $(document).ready( function() {
   $('#links').LinkSubjectMatters({
-      'owner' : 'FI-TEST'
+      'owner' : 'TEST'
   });
 });
 ```
@@ -149,7 +149,7 @@ Initialisation of plugin with modified settings:
 ```
 $(document).ready( function() {
   $('#links').LinkSubjectMatters({
-      'owner' : 'FI-TEST',
+      'owner' : 'TEST',
       'target' : 'shelf',
       'hideIfEmpty' : false
   });
