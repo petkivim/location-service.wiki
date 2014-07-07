@@ -272,8 +272,6 @@ Shelf-level information includes the basic information in Table 1, as well as th
 
 ### 5. Indicating libraries, collections and shelves on the map
 
-_"To indicate the map location of the library, collection and shelf, move the cursor over the map and mark the area by left-clicking its upper and lower corner. This fills the selected area with the colour defined in the settings. Since the areas are rectangular, you need two clicks to indicate an area."_
-
 Begin to map locations by first selecting a map in the **Map** menu. This displays the **Add/edit areas** button under the menu, as shown in the figure. If you select a different map, any areas selected on the previous map will be erased.
 
 ![](https://wiki.helsinki.fi/download/attachments/85502515/add_areas_1.png?version=1&modificationDate=1332586294088&api=v2)
