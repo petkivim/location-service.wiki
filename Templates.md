@@ -2,6 +2,21 @@ Use templates to define the layout and content of pages displayed to users at th
 
 Templates may contain HTML and JavaScript code, as well as Location Service tags, which give access to the information retrieved from the database. Since the layout of templates is defined in CSS style sheets, changes can be made easily and flexibly.
 
+### Table of contents
+
+* 1. [Compulsory templates](Templates#1-compulsory-templates) 
+  * 1.1 [System template](Templates#11-system-template)
+* 2. [Creating templates](Templates#2-creating-templates)
+  * 2.1 [Include collection code setting](Templates#21-include-collection-code-setting)
+  * 2.2 [Renaming](Templates#22-renaming)
+  * 2.3 [Including a template in another template](Templates#23-including-a-template-in-another-template)
+* 3. [Tags](Templates#3-tags)
+* 4. [Style sheets](Templates#4-style-sheets)
+  * 4.1 [Creating a new style sheet](Templates#41-creating-a-new-style-sheet)
+* 5. [Scripts](Templates#5-scripts)
+  * 5.1 [Creating a new script](Templates#51-creating-a-new-script)
+* 6. [Plugins](Templates#6-plugins)
+
 ### 1. Compulsory templates
 
 The service needs five templates for each of the added languages to display all the location information. Compulsory templates ensure the service can display the pages under every circumstance. If any of the templates are missing, the service returns an empty page for a location that uses the template. Table 1 displays the compulsory templates.
