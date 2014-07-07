@@ -59,7 +59,7 @@ The information in Location Service is kept up to date with the maintenance inte
               </td>
             </tr>
             <tr>
-              <td>Settings
+              <td>[[Settings]]
               </td>
               <td>
                 <p>Edit service settings.</p>
