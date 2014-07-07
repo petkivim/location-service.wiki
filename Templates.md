@@ -68,7 +68,7 @@ Compulsory templates can be created automatically when adding a new language, or
 
 [[Creating compulsory templates|Creating Compulsory Templates]].
 
-#### 1.1 System template
+#### <a name="1.1 System template"></a>1.1 System template
 
 All page templates are based on the default template (System template), which serves as a standard. This means that the common basic information is added automatically to new templates, saving you from having to add it separately each time you create a template. Figure 2 shows the location of the button used to edit the default template on the Templates page.
 
