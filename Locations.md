@@ -1,5 +1,20 @@
 The Locations section includes information about all the locations (libraries, collections and shelves) stored in the system. The information is arranged hierarchically, with libraries at the lowest level, collections at the middle level and shelves at the top level. This means you must first enter library-level information before moving on to collections and finally to shelves. However, shelf-level precision may not be needed for all locations; library- and collection-level information may suffice for some locations.
 
+### Table of contents
+
+* 1. [Basic information](Locations#1-basic-information)
+* 2. [Libraries](Locations#2-libraries)
+* 3. [Collections](Locations#3-collections)
+  * 3.1 [Match beginning setting](Locations#31-match-beginning-setting)
+  * 3.2 [Collection code setting](Locations#32-collection-code-setting)
+* 4. [Shelves](Locations#4-shelves)
+* 5. [Indicating libraries, collections and shelves on the map](Locations#5-indicating-libraries-collections-and-shelves-on-the-map)
+  * 5.1 [Angle setting](Locations#51-angle-setting)
+  * 5.2 [Google Maps](Locations#52-google-maps)
+    * 5.2.1 [Storing](Locations#521-storing)
+    * 5.2.2 [Linking](Locations#522-linking)
+* 6. [Deleting locations](Locations#6-deleting-locations)
+
 ### 1. Basic information
 
 Location details vary slightly depending on the level at which information is entered, but some of the basic information is always the same. Some of the details must be defined for individual [[languages|Languages]], while others remain the same irrespective of the language used. Table 1 describes the basic information common to all levels as well as the [[language|Languages]]-specificity of information.
