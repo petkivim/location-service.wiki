@@ -1,5 +1,3 @@
-_"The Locations section includes information about all the locations (libraries, collections and shelves) stored in the system."_
-
 The Locations section includes information about all the locations (libraries, collections and shelves) stored in the system. The information is arranged hierarchically, with libraries at the lowest level, collections at the middle level and shelves at the top level. This means you must first enter library-level information before moving on to collections and finally to shelves. However, shelf-level precision may not be needed for all locations; library- and collection-level information may suffice for some locations.
 
 ### 1. Basic information
