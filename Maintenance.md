@@ -1,3 +1,5 @@
+### Maintenance Interface
+
 The information in Location Service is kept up to date with the maintenance interface, which offers all the functionality required for these tasks. The maintenance interface consists of the following sections: Locations, Images and Maps, Languages, Templates, Subject Matters, Settings and Account. The functions of each section are briefly described in Table 1.
 
 <table>
@@ -76,3 +78,7 @@ The information in Location Service is kept up to date with the maintenance inte
           </tbody>
         </table>
 _Table 1. Functions in the sections of the maintenance interface._
+
+### Solr Index
+
+The Solr index stores information about [[locations|Locations]], [[languages|Languages]] and [[owners|Owners]]. The index is updated automatically when new data is entered or existing data is modified through the maintenance interface or the admin module's REST API. The index can also be regenerated which means that all the existing information is deleted and all the data is reindexed. The regeneration can be done by document type (maintenance interface, REST API) or by regenerating the whole index at once (REST API).
