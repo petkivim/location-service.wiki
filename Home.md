@@ -6,4 +6,4 @@
   * [[Deployment|Deployment]]
   * [[Maintenance|Maintenance]]
 * Technical Documentation
-** [[Setting up Development Environment]]
+  * [[Setting up Development Environment]]
