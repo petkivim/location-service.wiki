@@ -1,7 +1,9 @@
-* [[About the Location Service|About the Location Service]]
+* General
+  * [[About the Location Service|About the Location Service]]
+  * [[Glossary|Glossary]]
 * User Guides
   * [[Installation|Installation]]
   * [[Deployment|Deployment]]
   * [[Maintenance|Maintenance]]
 * Technical Documentation
-  * [[Glossary|Glossary]]
+** [[Setting up Development Environment]]
