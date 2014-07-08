@@ -13,6 +13,7 @@
     * 5.2.2 [Linking](Locations#522-linking)
 * 6. [Deleting locations](Locations#6-deleting-locations)
 * 7. [Reindexing locations](Locations#7-reindexing-locations)
+* 8. [Searching Locations](Locations#8-searching-locations)
 
 The Locations section includes information about all the locations (libraries, collections and shelves) stored in the system. The information is arranged hierarchically, with libraries at the lowest level, collections at the middle level and shelves at the top level. This means you must first enter library-level information before moving on to collections and finally to shelves. However, shelf-level precision may not be needed for all locations; library- and collection-level information may suffice for some locations.
 
@@ -335,3 +336,11 @@ http://localhost:8080/admin/locations.htm?index=true
 ```
 
 **NB!** Only users that belong to ADMIN group can regenerate indexes. When regenerating indexes, data of all the organizations will be reindexed, not only the data of the current organization of the admin user who runs the operation.
+
+### 8. Searching Locations
+
+It's possible to search locations using the search form located on top of the Locations page. It's possible to search by the following criterias: name, call number, location code and collection code.
+
+![](https://wiki.helsinki.fi/download/attachments/125051931/search.png?version=1&modificationDate=1385383217891&api=v2)
+
+_Figure 3. Locations search form._
