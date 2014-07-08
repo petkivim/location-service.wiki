@@ -344,3 +344,5 @@ It's possible to search locations using the search form located on top of the Lo
 ![](https://wiki.helsinki.fi/download/attachments/125051931/search.png?version=1&modificationDate=1385383217891&api=v2)
 
 _Figure 3. Locations search form._
+
+The results list contains always call number and type of the location (library / collection / shelf) despite of the field where the match was found.
