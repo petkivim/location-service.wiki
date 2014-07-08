@@ -191,7 +191,7 @@ Letter range: 0001-0010
 Location code: [0001]-[0010]
 ```
 
-**NB!** Case and accents are ignored, which means that for example a, A, à, â and ã are interpreted as the same character. However, this doesn't include Nordic characters ä, Ä, ö, Ö, å and Å- 
+**NB!** Case and accents are ignored, which means that for example a, A, à, â and ã are interpreted as the same character. However, ignoring accents doesn't apply to Nordic characters ä, Ä, ö, Ö, å and Å. 
 
 ### 2. Libraries
 
