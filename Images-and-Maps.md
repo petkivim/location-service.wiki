@@ -12,7 +12,7 @@ _Figure 1. Adding a new image._
 
 Deleting images uploaded to the server removes the files permanently. Only images that are not used for any location can be deleted from the server.
 
-### 3. Maps
+### 2. Maps
 
 Maps are language-specific while images are not. When adding maps to the service, a separate map version must be added for each language.
 
