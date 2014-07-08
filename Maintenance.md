@@ -80,7 +80,7 @@ The information in Location Service is kept up to date with the maintenance inte
 [[Users]]
               </td>
               <td>
-                <p>Add, edit and delete information related to users. **NB!** Restricted to ADMIN and LOCAL_ADMIN users.</p>
+                <p>Add, edit and delete information related to users. <b>NB!</b> Restricted to ADMIN and LOCAL_ADMIN users.</p>
               </td>
             </tr>
           </tbody>
