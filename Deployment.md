@@ -1,3 +1,17 @@
+### Table of contents
+
+* [Prior to Deployment|Deployment#prior-to-deployment]
+* [General|Deployment#general]
+* [Default template|Deployment#default-template]
+* [Languages|Deployment#languages]
+* [Subject Matters|Deployment#subject-matters]
+* [Images and maps|Deployment#images-and-maps]
+* [Locations|Deployment#locations]
+* [Templates|Deployment#templates]
+* [Library's search interface|Deployment#librarys-search-interface]
+* [Umlauts and special characters|Deployment#umlauts-and-special-characters]
+* [Reserved characters|Deployment#reserved-characters]
+
 This document is about deploying the Location Service, and it's targeted for organizations that are both running their own instance and using a hosted service.
 
 ### Prior to Deployment
