@@ -1,3 +1,8 @@
+### Table of contents
+
+* 1. [Search form](Statistics#1-search-form)
+* 2. [Search results](Statistics#2-search-results)
+
 The Statistics section offers simple statistical data about the number of individual users and searches carried out in the service within a specified period. The results can be grouped at a daily, monthly or yearly level. If you need more detailed statistics about Location Service and its use, you may find  [Google Analytics](http://www.google.com/analytics/) a useful service.
 
 ### 1. Search form
