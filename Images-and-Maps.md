@@ -46,7 +46,7 @@ Icon
 
 The drawing colour specifies the colour used to indicate the map location of a publication. Opacity, in turn, specifies the transparency of the drawing colour.
 
-Drawing colours and opacity can be specified for the entire service or for individual maps. Service-wide settings affect all maps, unless otherwise specified for an individual map. You may use non-default settings for an individual map’s drawing colour, opacity value, or both. If you want to change the drawing colour but keep the default opacity, specify the drawing colour in the map settings and leave the opacity field empty. If instead you want to change the opacity of a map, leave the field for the drawing colour empty, as shown in Figure 3.
+Drawing colours and opacity can be specified for the [[entire service|Settings#1-drawing-colour-and-opacity-of-maps]] or for individual maps. [[Service-wide settings|Settings#1-drawing-colour-and-opacity-of-maps]] affect all maps, unless otherwise specified for an individual map. You may use non-default settings for an individual map’s drawing colour, opacity value, or both. If you want to change the drawing colour but keep the default opacity, specify the drawing colour in the map settings and leave the opacity field empty. If instead you want to change the opacity of a map, leave the field for the drawing colour empty, as shown in Figure 3.
 
 ![](https://wiki.helsinki.fi/download/attachments/85502533/maps_2.png?version=1&modificationDate=1332594813701&api=v2)
 
