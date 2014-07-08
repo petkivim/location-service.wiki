@@ -345,4 +345,4 @@ It's possible to search locations using the search form located on top of the Lo
 
 _Figure 3. Locations search form._
 
-The results list contains always call number and type of the location (library / collection / shelf) despite of the field where the match was found.
+The results list contains always call number and type of the location (library / collection / shelf) despite of the criteria that was used for searching.
