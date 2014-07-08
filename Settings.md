@@ -1,4 +1,4 @@
-Table of contents
+### Table of contents
 
 * 1. [Drawing colour and opacity of maps](Settings#1-drawing-colour-and-opacity-of-maps)
 * 2. [Filters](Settings#2-filters)
