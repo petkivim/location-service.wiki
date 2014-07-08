@@ -1,3 +1,12 @@
+### Table of contents
+
+* 1. [Images](Images-and-Maps#1-images)
+* 2. [Maps](Images-and-Maps#2-maps)
+  * 2.1 [Google Maps](Images-and-Maps#21-google-maps)
+  * 2.2 [Drawing colour and opacity](Images-and-Maps#22-drawing-colour-and-opacity)
+* 3. [Map and image updates](Images-and-Maps#3-map-and-image-updates)
+* 4. [Select map/image menu](Images-and-Maps#4-select-mapimage-menu)
+
 Images and maps are primarily displayed in connection with [[location|Locations]] information and they can be linked to all [[locations|Locations]] in the service. However, for linking to be possible, maps and images must first be added to the service. Images and maps added to the service can also be handled using normal HTML conventions, that is, by adding to the template an img tag pointing to the image or map. Maps are [[language|Languages]]-specific while images are not.
 
 **Supported file formats include JPG, PNG, GIF and BMP.**
