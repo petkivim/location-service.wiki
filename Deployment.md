@@ -63,7 +63,7 @@ Use the Locations page in the maintenance application to handle location informa
 
 ### Templates
 
-The service needs at least [[five templates|Templates#1-compulsory-templates]] for each of the added languages to display all the location information. [[Compulsory templates|Templates#1-compulsory-templates]] ensure that the service can display the pages under every circumstance. In addition to the compulsory templates, the service may also contain [[other templates|Templates#2-creating-templates]] that are used to override the specifications in the compulsory ones. Templates make it possible to use [[CSS style sheets|Templates#4-style-sheets]], and JavaScript or jQuery [[scripts|/Templates#5-scripts]] can be used to create dynamic functions.
+The service needs at least [[five templates|Templates#1-compulsory-templates]] for each of the added languages to display all the location information. [[Compulsory templates|Templates#1-compulsory-templates]] ensure that the service can display the pages under every circumstance. In addition to the compulsory templates, the service may also contain [[other templates|Templates#2-creating-templates]] that are used to override the specifications in the compulsory ones. Templates make it possible to use [[CSS style sheets|Templates#4-style-sheets]], and JavaScript or jQuery [[scripts|Templates#5-scripts]] can be used to create dynamic functions.
 	
 Use the Templates page to handle page templates.
 
