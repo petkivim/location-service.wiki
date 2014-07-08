@@ -12,13 +12,13 @@ Deployment concludes with the addition of the Location Service link in the libra
 
 ### Default template
 
-The best way to begin entering information is to [[create a default template|Templates#11-system-template]] (System template), since it allows for language-specific [[obligatory templates|Templates#1-compulsory-templates]] to be easily created when adding languages. Add the basic HTML page structure to the default template so that users need not write it every time they create a new template.
+The best way to begin entering information is to [[create a default template|Templates#11-system-template]] (System template), since it allows for language-specific [[obligatory templates|Templates#1-compulsory-templates]] to be easily created when adding [[languages|Languages]]. Add the basic HTML page structure to the default template so that users need not write it every time they create a new template.
 
 ### Languages
 
-[[Languages]] are best added at the very beginning, since many other phases involve language-specific information. Languages may be added at a later stage, but this means that information related to the languages must be entered separately for [[subject matters|Subject Matters]], [[locations|Locations]] and [[templates|Templates]]. No restrictions apply to the number of languages used.
+[[Languages]] are best added at the very beginning, since many other phases involve language-specific information. [[Languages ]]may be added at a later stage, but this means that information related to the languages must be entered separately for [[subject matters|Subject Matters]], [[locations|Locations]] and [[templates|Templates]]. No restrictions apply to the number of languages used.
 
-It is very easy to add languages: you simply enter the appropriate language code and name. Select the Create templates option if the obligatory language-specific templates are to be automatically created when adding a language. Examples:
+It is very easy to add languages: you simply enter the appropriate language code and name. Select the [[Create templates|Languages#create-templates-setting]] option if the obligatory language-specific templates are to be automatically created when adding a language. Examples:
 
 ```
 Code: fi
@@ -43,33 +43,33 @@ Functionalities related to subject matters can be found through the Subject Matt
 
 ###  Images and maps
 	
-The difference between maps and images is that maps are language-specific while images are not. When adding maps to the service, a separate map version must be added for each language.
+The difference between [[maps|Images-and-Maps#2-maps]] and [[images|Images-and-Maps#1-images]] is that [[maps|Images-and-Maps#2-maps]] are language-specific while [[images|Images-and-Maps#1-images]] are not. When adding maps to the service, a separate map version must be added for each language.
 
-Images and maps are primarily displayed in connection with location information and can be added to all locations in the service. However, they must first be added to the service before they can be linked to the locations. Images and maps added to the service can also be handled using normal HTML conventions, that is, by adding to the template an img tag that points to the image or map. Images and maps can be added as links or by uploading the files to the server. The maintenance application verifies that the added links work and displays a notification of any invalid links. Supported file formats include JPG, PNG, GIF and BMP. All image files linked to a particular map must be in the same format.
+Images and maps are primarily displayed in connection with location information and can be added to all [[locations|Locations]] in the service. However, they must first be added to the service before they can be linked to the locations. Images and maps added to the service can also be handled using normal HTML conventions, that is, by adding to the template an ```<img>``` tag that points to the image or map. Images and maps can be added as links or by uploading the files to the server. The maintenance application verifies that the added links work and displays a notification of any invalid links. Supported file formats include JPG, PNG, GIF and BMP. All image files linked to a particular map must be in the same format.
 
 Maps are language-specific while images are not. When uploading maps to the server, a separate map version must be added for each language. In addition, all files linked to a particular map must be in the same format. Separate maps are required for each language even if the maps do not include language-specific information. If maps are added as links, different language versions cannot be defined. Such maps are instead displayed in the same way for all languages.
 
 Deleting images and maps uploaded to the server removes the files permanently. Only files that are not used for any location can be deleted from the server.
 
-Use the Images and Maps page in the maintenance application to handle images and maps.
+Use the [[Images and Maps]] page in the maintenance application to handle images and maps.
 
 ###  Locations
 
-As long as languages, subject matters, images and maps have been entered into the system before locations, all the required information can be linked to them at the time of entry. This means that location information does not need to be separately edited after the addition of subject matters.
+As long as [[languages|Languages]], [[subject matters|Subject Matters], [[images and maps|Images and Maps]] have been entered into the system before [[locations|Locations]], all the required information can be linked to them at the time of entry. This means that location information does not need to be separately edited after the addition of [[subject matters|Subject Matters].
 
-Location entry starts with information about the library, followed by the collection and shelf. The details vary slightly depending on the level of information, but some of the basic information is always the same.
+Location entry starts with information about the [[library|Locations#2-libraries]], followed by the [[collection|Locations#3-collections]] and [[shelf|Locations#4-shelves]]. The details vary slightly depending on the level of information, but some of the basic information is always the same.
 	
 Use the Locations page in the maintenance application to handle location information.
 
 ### Templates
 
-The service needs at least five templates for each of the added languages to display all the location information. Compulsory templates ensure that the service can display the pages under every circumstance. In addition to the compulsory templates, the service may also contain other templates that are used to override the specifications in the compulsory ones. Templates make it possible to use CSS style sheets, and JavaScript or jQuery scripts can be used to create dynamic functions.
+The service needs at least [[five templates|Templates#1-compulsory-templates]] for each of the added languages to display all the location information. [[Compulsory templates|Templates#1-compulsory-templates]] ensure that the service can display the pages under every circumstance. In addition to the compulsory templates, the service may also contain [[other templates|Templates#2-creating-templates]] that are used to override the specifications in the compulsory ones. Templates make it possible to use [[CSS style sheets|Templates#4-style-sheets]], and JavaScript or jQuery [[scripts|/Templates#5-scripts]] can be used to create dynamic functions.
 	
 Use the Templates page to handle page templates.
 
 ### Library's search interface
 
-After entering the required location information, you must add a link to the service in the library's search interface. The required service parameters are passed as link parameters and include the call number, user interface language, the library’s ISIL identifier, as well as the volume’s status (indicating if the volume is available). A separate collection code may also be used to differentiate between volumes that have the same call number but belong to different collections. Collection codes are not compulsory and are best reserved for cases in which the volume’s collection cannot be identified by the call number alone. If a headword, used to alphabetically shelve the volume, is passed along with the other location information, Location Service is able to separate the headword from the other information and display it to the user separately. The callno parameter indicates the volume’s location, the status parameter whether the volume is available, and the lang parameter the user interface language. Use the collection parameter to add the collection code. The following is an example of a link to Location Service.
+After entering the required location information, you must add a link to the service in the library's search interface. The required service parameters are passed as link parameters and include the call number, user interface language, the organization's owner code, as well as the volume’s status (indicating if the volume is available). A separate [[collection code|Locations#32-collection-code-setting]] may also be used to differentiate between volumes that have the same call number but belong to different collections. [[Collection codes|Locations#32-collection-code-setting]] are not compulsory and are best reserved for cases in which the volume’s collection cannot be identified by the call number alone. If a headword, used to alphabetically shelve the volume, is passed along with the other location information, Location Service is able to separate the headword from the other information and display it to the user separately. The **callno** parameter indicates the volume’s location, the **status** parameter whether the volume is available, and the **lang** parameter the user interface language. Use the **collection** parameter to add the collection code. The following is an example of a link to Location Service.
 
 ```
 http://localhost:8080/endpoint/LocationHandler?callno=L Col 001 Smith&status=0&lang=en&owner=TEST
