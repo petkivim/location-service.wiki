@@ -6,7 +6,7 @@ Table of contents
   * 2.2 [Deleting filters](Settings#22-deleting-filters)
 * 3. [Redirects](Settings#3-redirects)
 * 4. [Filter or redirect?](Settings#4-filter-or-redirect)
-* 5. [Settings for the Exporter interface](5-settings-for-the-exporter-interface)
+* 5. [Settings for the Exporter interface](Settings#5-settings-for-the-exporter-interface)
 
 Use the Settings page to edit organization-specific settings related to Location Service.
 
