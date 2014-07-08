@@ -22,6 +22,8 @@ Code: it
 Name: Italian
 ```
 
+#### Create templates setting
+
 When adding languages, the **Create templates** setting is selected by default. This means that the compulsory page templates (5) for languages are created automatically. The page templates are based on the default template (System template), which serves as a standard for all new templates. This means that the common basic information is added automatically to new templates, saving you from having to add it separately each time you create a template. Compulsory templates can also be added later in the Templates section. If you wish to do this, do not select the **Create templates** setting.
 
 In the link to Location Service (added to the discovery layer), the value of the lang parameter must be one of the language codes defined in the system. If you change the language code, you must also update it in the collection catalogue link.
