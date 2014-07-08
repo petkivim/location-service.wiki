@@ -82,3 +82,5 @@ _Table 1. Functions in the sections of the maintenance interface._
 ### Solr Index
 
 The Solr index stores information about [[locations|Locations]], [[languages|Languages]] and [[owners|Owners]]. The index is updated automatically when new data is entered or existing data is modified through the maintenance interface or the admin module's REST API. The index can also be regenerated which means that all the existing information is deleted and all the data is reindexed. The regeneration can be done by document type (maintenance interface, REST API) or by regenerating the whole index at once (REST API).
+
+Only users that belong to ADMIN group can regenerate indexes. When regenerating indexes, data of all the organizations will be reindexed, not only the data of the current organization of the admin user who runs the operation.
