@@ -1,3 +1,13 @@
+Table of contents
+
+* 1. [Drawing colour and opacity of maps](Settings#1-drawing-colour-and-opacity-of-maps)
+* 2. [Filters](Settings#2-filters)
+  * 2.1 [Adding filters](Settings#21-adding-filters)
+  * 2.2 [Deleting filters](Settings#22-deleting-filters)
+* 3. [Redirects](Settings#3-redirects)
+* 4. [Filter or redirect?](Settings#4-filter-or-redirect)
+* 5. [Settings for the Exporter interface](5-settings-for-the-exporter-interface)
+
 Use the Settings page to edit organization-specific settings related to Location Service.
 
 ### 1. Drawing colour and opacity of maps
