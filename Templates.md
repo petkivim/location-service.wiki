@@ -1,4 +1,3 @@
-
 ### Table of contents
 
 * 1. [Compulsory templates](Templates#1-compulsory-templates) 
@@ -14,13 +13,13 @@
   * 5.1 [Creating a new script](Templates#51-creating-a-new-script)
 * 6. [Plugins](Templates#6-plugins)
 
-Use templates to define the layout and content of pages displayed to users at the level of library, collection or individual shelf. If you define a template for an entire collection – or all of the library’s collections – you need not create a template for each shelf. If required, you may nevertheless create a unique template for a collection or shelf, which is used only for that particular location. If the library has several checkout counters, and each has its own location code, you can also define templates for them – either individually or as a group.
+Use templates to define the layout and content of pages displayed to users at the level of [[library|Locations#2-libraries]], [[collection|Locations#3-collections]] or individual [[shelf|Locations#4-shelves]]. If you define a template for an entire collection – or all of the library’s collections – you need not create a template for each shelf. If required, you may nevertheless create a unique template for a collection or shelf, which is used only for that particular location. If the library has several checkout counters, and each has its own location code, you can also define templates for them – either individually or as a group.
 
 Templates may contain HTML and JavaScript code, as well as Location Service tags, which give access to the information retrieved from the database. Since the layout of templates is defined in CSS style sheets, changes can be made easily and flexibly.
 
 ### 1. Compulsory templates
 
-The service needs five templates for each of the added languages to display all the location information. Compulsory templates ensure the service can display the pages under every circumstance. If any of the templates are missing, the service returns an empty page for a location that uses the template. Table 1 displays the compulsory templates.
+The service needs five templates for each of the added [[languages|Languages]] to display all the location information. Compulsory templates ensure the service can display the pages under every circumstance. If any of the templates are missing, the service returns an empty page for a location that uses the template. Table 1 displays the compulsory templates.
 
 <table>
           <tbody>
@@ -108,7 +107,7 @@ Add the basic HTML page format to the default template so that users need not wr
 
 ### 2. Creating templates
 
-In addition to the compulsory templates, the service may also contain other templates used to override the specifications in the compulsory ones. Compulsory templates are used if no other templates have been defined for a specific location. Templates can be defined for a specific library, collection or shelf. You can also create templates that are not bound to a specific location and include them in other templates. Table 2 lists the types of templates and their scope. It does not include the compulsory templates, which are listed in Table 1.
+In addition to the compulsory templates, the service may also contain other templates used to override the specifications in the compulsory ones. Compulsory templates are used if no other templates have been defined for a specific [[location|Locations]]. Templates can be defined for a specific [[library|Locations#2-libraries]], [[collection|Locations#3-collections]] or [[shelf|Locations#4-shelves]]. You can also create templates that are not bound to a specific location and include them in other templates. Table 2 lists the types of templates and their scope. It does not include the compulsory templates, which are listed in Table 1.
 
 <table>
           <tbody>
@@ -237,7 +236,7 @@ Instructions for creating different types of templates:
 
 #### 2.1 Include collection code setting
 
-The **Include collection code** checkbox at the top of the **Add template** view in Figure 4 is related to the **Collection code** field in the collection information. If you select the checkbox, the Collection code defined in collection- and shelf-level templates will be added to the name of the template, allowing for unique templates to be defined for locations with the same signum. The Collection code is displayed after the name of the template, formed by the location codes of the library, collection and shelf selected in the **Template** field. If no Collection code is associated with the selected location, this checkbox has no impact on the name of the template. If the library’s collections have no overlapping signums, there is no need to use the **Include collection** code setting.
+The **Include collection code** checkbox at the top of the **Add template** view in Figure 4 is related to the [[Collection code|Locations#32-collection-code-setting]] field in the collection information. If you select the checkbox, the Collection code defined in collection- and shelf-level templates will be added to the name of the template, allowing for unique templates to be defined for locations with the same signum. The Collection code is displayed after the name of the template, formed by the location codes of the library, collection and shelf selected in the **Template** field. If no Collection code is associated with the selected location, this checkbox has no impact on the name of the template. If the library’s collections have no overlapping signums, there is no need to use the [Include collection code|Locations#32-collection-code-setting]] setting.
 
 **Example:** Library L has two collections, e.g., a textbook collection and a general collection, which contain overlapping signums, such as L001. However, a shelf-level template needs to be created for each collection so that information specific to either of the two collections can be included in the template. The code of the textbook collection, “texcol”, and that of the general collection, “gencol”, have been entered in the **Collection code** field of each collection. When creating shelf-level templates, you must select the Include collection code checkbox. This will display the code of the selected collection at the end of the template name. The template will now be used only for shelves in the selected collection. If you do not select the **Include collection code** checkbox, the template will be used for shelves in both the textbook and general collections. This is because the signums of the shelves in both collections are identical, as are the names of the templates if they do not contain the collection code. If a library has collections with overlapping signums, some of the collections can be assigned templates with the Include collection code selected, while using a shared template for the other collections.
 
