@@ -14,8 +14,7 @@ Use the Settings page to edit organization-specific settings related to Location
 
 The drawing colour specifies the colour used to indicate the map location of a publication. Opacity, in turn, specifies the transparency of the drawing colour.
 
-Drawing colours and opacity can be specified for the entire service or for individual maps. The default settings defined on the Settings page affect all maps, unless otherwise specified for an individual map. Define the default settings in the Drawing Settings section on the Settings page.
-
+Drawing colours and opacity can be specified for the entire service or for [individual maps|Images-and-Maps#22-drawing-colour-and-opacity]. The default settings defined on the Settings page affect all maps, unless otherwise specified for an [individual map|Images-and-Maps#22-drawing-colour-and-opacity]. Define the default settings in the Drawing Settings section on the Settings page.
 
 ![](https://wiki.helsinki.fi/download/attachments/85502539/settings_1.png?version=1&modificationDate=1333170391106&api=v2)
 
