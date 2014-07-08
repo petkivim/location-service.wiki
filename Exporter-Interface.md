@@ -174,3 +174,7 @@ The search type parameter determines the field in which the search is performed.
 _Table 2. Targets of search._
 
 The following URL address illustrates the use of parameters.
+
+```
+http://localhost:8080/endpoint/Exporter?owner=TEST&type=callno&children=no&search=sib course 0.11&position=any&version=2
+```
