@@ -174,6 +174,23 @@ _"The Staff note 1 and 2 fields are used for staff comments. They are not availa
 
 It's possible to use letter ranges in the location code field. This means that a single location is needed for all the signums inside the given letter range.
 
+```
+Syntax:
+Location code: [begin]-[end]
+ 
+Example 1
+Letter range: A-I
+Location code: [A]-[I]
+ 
+Example 2
+Letter range: Tek-Uus
+Location code: [Tek]-[Uus]
+ 
+Example 3
+Letter range: 0001-0010
+Location code: [0001]-[0010]
+```
+
 ### 2. Libraries
 
 Library-level information consists of the basic information given in Table 1.
