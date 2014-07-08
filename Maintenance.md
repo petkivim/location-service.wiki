@@ -75,6 +75,14 @@ The information in Location Service is kept up to date with the maintenance inte
                 <p>View and update user ID information, such as passwords.</p>
               </td>
             </tr>
+            <tr>
+              <td>
+[[Users]]
+              </td>
+              <td>
+                <p>Add, edit and delete information related to users. **NB!** Restricted to ADMIN and LOCAL_ADMIN users.</p>
+              </td>
+            </tr>
           </tbody>
         </table>
 _Table 1. Functions in the sections of the maintenance interface._
