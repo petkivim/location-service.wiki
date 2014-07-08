@@ -4,7 +4,7 @@ Subject matters are used to describe collections and shelves, and can be defined
 
 _Figure 1. Adding a new subject matter._
 
-Subject matters are linked to a collection and/or shelf when adding or modifying a [location|Locations]]. Subject matters included in the service can be freely edited later, and the changes will be automatically displayed for all the locations to which the subject matter has been linked.
+Subject matters are linked to a [[collection|Locations#3-collections]] and/or [[shelf|Locations#4-shelves]] when adding or modifying a [[location|Locations]]. Subject matters included in the service can be freely edited later, and the changes will be automatically displayed for all the locations to which the subject matter has been linked.
 
 ![](https://wiki.helsinki.fi/download/attachments/85502537/subject_matters_2.png?version=1&modificationDate=1332600619973&api=v2)
 
