@@ -55,7 +55,7 @@ Use the [[Images and Maps]] page in the maintenance application to handle images
 
 ###  Locations
 
-As long as [[languages|Languages]], [[subject matters|Subject Matters], [[images and maps|Images and Maps]] have been entered into the system before [[locations|Locations]], all the required information can be linked to them at the time of entry. This means that location information does not need to be separately edited after the addition of [[subject matters|Subject Matters].
+As long as [[languages|Languages]], [[subject matters|Subject Matters]], [[images and maps|Images and Maps]] have been entered into the system before [[locations|Locations]], all the required information can be linked to them at the time of entry. This means that location information does not need to be separately edited after the addition of [[subject matters|Subject Matters].
 
 Location entry starts with information about the [[library|Locations#2-libraries]], followed by the [[collection|Locations#3-collections]] and [[shelf|Locations#4-shelves]]. The details vary slightly depending on the level of information, but some of the basic information is always the same.
 	
