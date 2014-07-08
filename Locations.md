@@ -1,6 +1,7 @@
 ### Table of contents
 
 * 1. [Basic information](Locations#1-basic-information)
+* 1.1 [Letter ranges](Locations#11-letter-ranges)
 * 2. [Libraries](Locations#2-libraries)
 * 3. [Collections](Locations#3-collections)
   * 3.1 [Match beginning setting](Locations#31-match-beginning-setting)
@@ -168,6 +169,10 @@ Location details vary slightly depending on the level at which information is en
 _Table 1. Basic information common to all levels._
 
 _"The Staff note 1 and 2 fields are used for staff comments. They are not available in [[templates|Templates]]. However, the content of the fields can be displayed by performing a search in the [[Exporter interface|Exporter Interface]], which means the comments are ultimately available to everyone. The search interface also makes it possible for these fields to be searched."_
+
+#### 1.1 Letter ranges
+
+It's possible to use letter ranges in the location code field. This means that a single location is needed for all the signums inside the given letter range.
 
 ### 2. Libraries
 
