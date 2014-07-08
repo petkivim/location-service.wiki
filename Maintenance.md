@@ -83,6 +83,14 @@ The information in Location Service is kept up to date with the maintenance inte
                 <p>Add, edit and delete information related to users. <b>NB!</b> Restricted to ADMIN and LOCAL_ADMIN users.</p>
               </td>
             </tr>
+            <tr>
+              <td>
+[[Owners]]
+              </td>
+              <td>
+                <p>Add, edit and delete information related to owners. <b>NB!</b> Restricted to ADMIN users.</p>
+              </td>
+            </tr>
           </tbody>
         </table>
 _Table 1. Functions in the sections of the maintenance interface._
