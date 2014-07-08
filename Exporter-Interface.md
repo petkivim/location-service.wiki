@@ -62,10 +62,21 @@ Search criteria are defined using parameters in the interface search address. Th
                 <p>owner</p>
               </td>
               <td>
-                <p>The ISIL identifier of the library that the search targets.</p>
+                <p>The owner code of the organization that the search targets.</p>
               </td>
               <td>
                 <p>string</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>version</p>
+              </td>
+              <td>
+                <p>The version of the interface that's used in the search. Value 1 equals to version 1, which is a database search. Value 2 equals to version 2, which is a Solr search. The default value is 1. Result set returned by the version 1 can contain the same location multiple times, if it contains multiple matches to the condition. Version 2 returns each location only once.</p>
+              </td>
+              <td>
+                <p>1 / 2</p>
               </td>
             </tr>
           </tbody>
@@ -140,6 +151,14 @@ The search type parameter determines the field in which the search is performed.
               <td>
                 <p>Staff note 2</p>
               </td>
+            </tr>
+            <tr>
+              <td colspan="1">shelf</td>
+              <td colspan="1">Shelf (only collections and shelves)</td>
+            </tr>
+            <tr>
+              <td colspan="1">floor</td>
+              <td colspan="1">Floor</td>
             </tr>
             <tr>
               <td colspan="1">id</td>
