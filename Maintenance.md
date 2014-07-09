@@ -102,4 +102,4 @@ The Solr index stores information about [[locations|Locations]], [[languages|Lan
 * [[Locations|Locations#7-reindexing-locations]]
 * [[Languages|Languages#reindexing-languages]]
 
-Only users that belong to ADMIN group can regenerate indexes. When regenerating indexes, data of all the organizations will be reindexed, not only the data of the current organization of the admin user who runs the operation.
+Only users that belong to ADMIN group can regenerate indexes. When regenerating indexes, data of all the organizations will be reindexed, not only the data of the current organization of the admin user who runs the operation. Regenerating the indexes of a single organization is not currently supported.
