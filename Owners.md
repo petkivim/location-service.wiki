@@ -18,3 +18,7 @@ It's recommended to use **Index interval** or **Index external** strategy as the
 #### Other settings
 
 Other settings related to owners are described in detail in the [[settings|Settings]] section.
+
+#### Directories
+
+Each owner has its own directory structure in both Endpoint and Admin applications.
