@@ -172,7 +172,9 @@ _"The Staff note 1 and 2 fields are used for staff comments. They are not availa
 
 #### 1.1 Letter ranges
 
-It's possible to use letter ranges in the location code field. This means that a single location is needed for all the signums inside the given letter range.
+It's possible to use letter ranges in the location code field. This means that a single location object is needed for all the locations which signum is inside the given letter range. For example, all the shelves belonging to the same collection which location code is starting with letter A to D can be stored as a single location.
+
+Letter ranges are defined in the Location code field by placing beginning and ending points inside square brackets separated by a dash.
 
 ```
 Syntax:
@@ -191,7 +193,13 @@ Letter range: 0001-0010
 Location code: [0001]-[0010]
 ```
 
+Beginning and ending points can contain one or more characters, also numbers. However, letter ranges are always compared as strings which means that for example leading zeros effect on the result.
+
 **NB!** Case and accents are ignored, which means that for example a, A, à, â and ã are interpreted as the same character. However, ignoring accents doesn't apply to Nordic characters ä, Ä, ö, Ö, å and Å. 
+
+Custom [[templates|Templates]] can be created for locations based on letter ranges, just as for any other locations.
+
+**NB!** Match beginning setting must not be used together with letter ranges as it will result in erroneous search results.
 
 ### 2. Libraries
 
