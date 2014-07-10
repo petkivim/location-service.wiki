@@ -34,3 +34,35 @@ This will start up the Jetty application server on port 8983, and use your termi
 You can see that the Solr is running by loading http://localhost:8983/solr/ in your web browser. This is the main starting point for Administering Solr. 
 
 **NB!** The Location Service has been tested only with Solr 4.7.0, but other versions of Solr may work as well.
+
+### Getting the code
+
+There are several of ways to get code, e.g. download it as a [zip](https://github.com/petkivim/location-service/archive/master.zip) file or clone the git repository.
+
+```
+git clone https://github.com/petkivim/location-service.git
+```
+
+The code is located in the ```src``` folder and the application is made up of two modules ```endpoint``` and ```admin```.
+
+### Building the code
+
+Location Service uses maven as the build management tool. In order to build the whole project and generate the two war files (endpoint.war and admin.war), you must run the maven command below from the ```src``` directory.
+
+```
+mvn clean install
+```
+
+Running the above maven command generates the war files under the directories presented below:
+
+```
+src/endpoint/target/endpoint.war
+```
+
+and
+
+```
+src/admin/target/admin.war
+```
+ 
+
