@@ -101,7 +101,7 @@ service.name=endpoint
 service.name.postfix=target/endpoint-x.x.x-RELEASE
 service.path=/home/user/location-service/src/
 service.webPath=http://localhost:8080/
-service.version=3.0.0
+service.version=x.x.x
 ```
 
 ```service.path``` is the absolute path of the project root. ```service.name.postfix``` is the relative path of the directory containing the compiled files. 
