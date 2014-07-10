@@ -2,7 +2,7 @@ Owners represent libraries and organizations that are using the Location Service
 
 #### Owner code
 
-Each owner has a unique **owner code** that is passed as a URL parameter when searching information from the service. Owner code is given when a new owner object is created and it can be modified afterwards. 
+Each owner has a unique **owner code** that is passed as a [[URL parameter|Deployment#librarys-search-interface]] when searching information from the service. Owner code is given when a new owner object is created and it can be modified afterwards. 
 
 #### Locating strategy
 
