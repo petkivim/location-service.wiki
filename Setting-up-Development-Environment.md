@@ -104,6 +104,82 @@ In this case the path results in:
 
 #### Admin settings
 
+Update config.properties configuration file. The following properties must be updated: ```service.webPath```, ```db.user```, ```db.password```, ```db.jdbcUrl```, ```mail.host```, ```mail.port```, ```mail.user```, ```mail.password```.
+
+```
+src/admin/src/main/webapp/WEB-INF/classes/config.properties
+```
+
+Four new properties must be added under the Application properties section ```service.name.postfix```, ```service.path```, ```admin.name.postfix``` and ```admin.path```. Let's assume that the Enpoint module is located in the ```/home/user/location-service/src/endpoint``` directory and the Admin module in the ```/home/user/location-service/src/admin``` directory. In this case Application properties must have the following values:
+
+
+```
+# Application properties
+admin.name=admin
+admin.name.postfix=target/admin-x.x.x-RELEASE
+admin.path=/home/user/location-service/src/
+service.name=endpoint
+service.name.postfix=target/endpoint-x.x.x-RELEASE
+service.path=/home/user/location-service/src/
+service.webPath=http://localhost:8080/
+```
+
+```service.path``` and ```admin.path``` are the absolute path of the project root. ```service.name.postfix``` and ```admin.name.postfix``` are the relative paths of the directories containing the compiled files. 
+
+The absolute paths of compiled files is built according to the following logic:
+
+```
+# Endpoint
+${service.path}${service.name}/{service.name.postfix}
+
+# Admin
+${admin.path}${admin.name}/{admin.name.postfix}
+```
+
+In this case the paths result in:
+
+```
+# Endpoint
+/home/user/location-service/src/endpoint/target/endpoint-x.x.x-RELEASE
+
+# Admin
+/home/user/location-service/src/admin/target/admin-x.x.x-RELEASE
+```
+
+Update src/admin/src/main/webapp/META-INF/context.xml configuration file. "jdbc/mysql" resource's "username", "password" and "url" attributes must be updated. They should contain username, password and connection url for the database connection.
+
+```
+<Resource name="jdbc/mysql" 
+  auth="Container" 
+  type="javax.sql.DataSource" 
+  maxActive="20" 
+  maxIdle="10" 
+  maxWait="10000"
+  driverClassName="com.mysql.jdbc.Driver" 
+  url="jdbc:mysql://localhost/location_service"  
+  username="[username]"
+  password="[password]"
+/>
+```
+
+Copy the database driver MySQL/PostgreSQL from webapps/admin/WEB-INF/lib to Tomcat's lib directory (tomcat.home/lib).
+
+```
+mysql-connector-java-5.1.6.jar
+postgresql-9.1-901.jdbc4.jar
+```
+
+#### Mail settings
+
+If you want to use your GMail account for sending email, use the following configuration.
+
+```
+mail.host=smtp.gmail.com
+mail.port=587
+mail.user=[username]
+mail.password=[password]
+```
+
 #### Netbeans
 
 Opening the project in Netbeans.
