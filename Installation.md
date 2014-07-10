@@ -80,7 +80,7 @@ jar xvf endpoint.war
 rm endpoint.war
 ```
 
-* Update config.properties configuration file. The following properties must be updated: service.webPath, db.user, db.password, db.jdbcUrl, mail.host, mail.port, mail.user, mail.password.
+* Update config.properties configuration file. The following properties must be updated: ```service.webPath```, ```db.user```, ```db.password```, ```db.jdbcUrl```, ```mail.host```, ```mail.port```, ```mail.user```, ```mail.password```.
 
 ```
 tomcat.home/webapps/endpoint/WEB-INF/classes/config.properties
@@ -122,7 +122,7 @@ jar xvf admin.war
 rm admin.war
 ```
 
-* Update config.properties configuration file. The following properties must be updated: service.webPath, db.user, db.password, db.jdbcUrl, mail.host, mail.port, mail.user, mail.password.
+* Update config.properties configuration file. The following properties must be updated: ```service.webPath```, ```db.user```, ```db.password```, ```db.jdbcUrl```, ```mail.host```, ```mail.port```, ```mail.user```, ```mail.password```.
 
 ```
 tomcat.home/webapps/admin/WEB-INF/classes/config.properties
@@ -141,7 +141,7 @@ mail.password=[password]
 
 * If Tomcat is not running in port 8080, update the value of the solr.host property.
 
-* Update webapps/admin/META-INF/context.xml configuration file. "jdbc/mysql" resource's "username", "password" and "url" attributes must be updated. They should contain username, password and connection url for the database connection.
+* Update webapps/admin/META-INF/context.xml configuration file. ```jdbc/mysql``` resource's ```username```, ```password``` and ```url``` attributes must be updated. They should contain username, password and connection url for the database connection.
 
 ```
 <Resource name="jdbc/mysql" 
