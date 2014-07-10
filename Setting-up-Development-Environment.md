@@ -1,3 +1,17 @@
+### Table of contents
+
+* [Software Requirements](Setting-up-Development-Environment#software-requirements)
+* [Database](Setting-up-Development-Environment#database)
+* [Solr](Setting-up-Development-Environment#solr)
+* [Getting the code](Setting-up-Development-Environment#getting-the-code)
+* [Building the code](Setting-up-Development-Environment#building-the-code)
+* [IDE Setup](Setting-up-Development-Environment#ide-setup)
+  * [Endpoint settings](Setting-up-Development-Environment#endpoint-settings)
+  * [Admin settings](Setting-up-Development-Environment#admin-settings)
+  * [Mail settings](Setting-up-Development-Environment#mail-settings)
+  * [Netbeans](Setting-up-Development-Environment#netbeans)
+* [Running the application](Setting-up-Development-Environment#running-the-application)
+
 This document describes how a developer's workstation can be setup.
 
 ### Software Requirements
