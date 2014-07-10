@@ -17,14 +17,18 @@ Setting up the database is explained [[here|Installation#database]].
 
 Setting up Solr for production environment is explained [[here|Installation#solr]].
 
-_Alternatively_, in the development environment Solr doesn't necessarily have to be deployed in Tomcat. The simplest way is to download Solr and use the example index that's included in the package. Just copy the Location Service's [schema.xml](https://raw.githubusercontent.com/petkivim/location-service/master/solr/schema.xml) in ```solr-4.7.x/example/solr/collection1/conf``` folder and deploy Solr in Jetty that's included in the example index. To launch Jetty with the Solr WAR,  just run the start.jar.
+_Alternatively_, in the development environment Solr doesn't necessarily have to be deployed in Tomcat. The simplest way is to download Solr and use the example index that's included in the package. Just copy the Location Service's [schema.xml](https://raw.githubusercontent.com/petkivim/location-service/master/solr/schema.xml) in 
+
+```solr/example/solr/collection1/conf``` 
+
+folder and deploy Solr in Jetty that's included in the example index. To launch Jetty with the Solr WAR,  just run the start.jar.
 
 ```
-user:~/solr-4.7.0/example$ java -jar start.jar
+user:~/solr/example$ java -jar start.jar
 ```
 
 This will start up the Jetty application server on port 8983, and use your terminal to display the logging information from Solr.
 
 You can see that the Solr is running by loading http://localhost:8983/solr/ in your web browser. This is the main starting point for Administering Solr. 
 
-**NB!** The Location Service has been tested only with Solr 4.7.0, but other versions may work as well.
+**NB!** The Location Service has been tested only with Solr 4.7.0, but other versions of Solr may work as well.
