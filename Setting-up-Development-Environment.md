@@ -19,7 +19,9 @@ Setting up Solr for production environment is explained [[here|Installation#solr
 
 _Alternatively_, in the development environment Solr doesn't necessarily have to be deployed in Tomcat. The simplest way is to download Solr and use the example index that's included in the package. Just copy the Location Service's [schema.xml](https://raw.githubusercontent.com/petkivim/location-service/master/solr/schema.xml) in 
 
-```solr/example/solr/collection1/conf``` 
+```
+solr/example/solr/collection1/conf
+``` 
 
 folder and deploy Solr in Jetty that's included in the example index. To launch Jetty with the Solr WAR,  just run the start.jar.
 
