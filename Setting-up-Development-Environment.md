@@ -191,3 +191,22 @@ Opening the project in Netbeans.
 Adding a new Tomcat server.
 
 * Tools -> Servers -> Add Server
+
+### Running the application
+
+Before starting Tomcat ensure the JAVA_OPTS has the following memory settings:
+
+```
+JAVA_OPTS="-Xms512m -Xmx768m -XX:PermSize=512m -XX:MaxPermSize=512m"
+```
+
+Below there are the default URLs of the applications. The default username for the Admin application is "admin" and password "ChangeMe". It's strongly recommended to change the password immediately.
+
+* Solr
+  * [http://localhost:8080/solr/](http://localhost:8080/solr/)
+* Location Service Endpoint
+  * [http://localhost:8080/endpoint](http://localhost:8080/endpoint)
+* Location Service Admin
+  * [http://localhost:8080/admin](http://localhost:8080/admin)
+  
+Applications' log files are located in Tomcat's log folder (tomcat.home/logs) and they are named solr.log, location-service.log and location-service-admin.log.
