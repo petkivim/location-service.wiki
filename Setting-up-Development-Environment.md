@@ -8,3 +8,11 @@ This document describes how a developer's workstation can be setup.
 * Tomcat 6 or 7
 * Solr 4.7.0
 * Maven 3.x
+
+### Database
+
+Setting up the database is explained [[here|Installation#database]].
+
+### Solr
+
+Setting up Solr is explained [[here|Installation#solr]].
