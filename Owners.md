@@ -1,7 +1,8 @@
-Owners represent libraries and organizations that are using the Location Service application. Each library and organization using the Location Service must have its own Owner object in the system. All the other information stored in the system is connected to the Owner object. Adding a new organization to the system is done by creating a new Owner object for the organization.
+Owners represent libraries and organizations that are using the Location Service application. Each library and organization using the Location Service must have its own Owner object in the system. All the other information stored in the system is connected to the Owner object. Adding a new organization to the system is done by creating a new Owner object for the organization. **NB!** Only users that belong to the ADMIN group are allowed to add, update or delete owners.
 
 #### Owner code
-Each owner has an unique **owner code** that is passed an URL parameter when searching information from the service. Owner code is given when a new owner object is created and it can be modified afterwards. 
+
+Each owner has a unique **owner code** that is passed as a URL parameter when searching information from the service. Owner code is given when a new owner object is created and it can be modified afterwards. 
 
 #### Locating strategy
 
@@ -18,7 +19,3 @@ It's recommended to use **Index interval** or **Index external** strategy as the
 #### Other settings
 
 Other settings related to owners are described in detail in the [[settings|Settings]] section.
-
-#### Directories
-
-Each owner has its own directory structure in both Endpoint and Admin applications.
