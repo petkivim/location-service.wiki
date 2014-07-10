@@ -67,7 +67,42 @@ src/admin/target/admin.war
  
 ### IDE Setup
 
-The project can be imported into different IDEs, but currently this section covers only Netbeans.
+The project can be imported into different IDEs, but currently this section covers only Netbeans. However, some modifications are required regardless of the IDE that's being used.
+
+#### Endpoint settings
+
+Update config.properties configuration file. The following properties must be updated: ```service.webPath```, ```db.user```, ```db.password```, ```db.jdbcUrl```, ```mail.host```, ```mail.port```, ```mail.user```, ```mail.password```.
+
+```
+src/endpoint/src/main/webapp/WEB-INF/classes/config.properties
+```
+
+Two new properties must be added under the Application properties section ```service.name.postfix``` and ```service.path```. Let's assume that the Enpoint module is located in the ```/home/user/location-service/src/endpoint``` directory. In this case Application properties must have the following values:
+
+```
+# Application properties
+service.name=endpoint
+service.name.postfix=target/endpoint-x.x.x-RELEASE
+service.path=/home/user/location-service/src/
+service.webPath=http://localhost:8080/
+service.version=3.0.0
+```
+
+```service.path``` is the absolute path of the project root. ```service.name.postfix``` is the relative path of the directory containing the compiled files. 
+
+The absolute path of compiled files is built according to the following logic:
+
+```
+${service.path}${service.name}/{service.name.postfix}
+```
+
+In this case the path results in:
+
+```
+/home/user/location-service/src/endpoint/target/endpoint-x.x.x-RELEASE
+```
+
+#### Admin settings
 
 #### Netbeans
 
