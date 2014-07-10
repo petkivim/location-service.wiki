@@ -65,4 +65,16 @@ and
 src/admin/target/admin.war
 ```
  
+### IDE Setup
 
+The project can be imported into different IDEs, but currently this section covers only Netbeans.
+
+#### Netbeans
+
+Opening the project in Netbeans.
+
+* File -> Open Project -> path of the src folder -> Click Open Project button
+
+Adding a new Tomcat server.
+
+* Tools -> Servers -> Add Server
