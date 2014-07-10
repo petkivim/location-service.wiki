@@ -35,6 +35,8 @@ You can see that the Solr is running by loading http://localhost:8983/solr/ in y
 
 **NB!** The Location Service has been tested only with Solr 4.7.0, but other versions of Solr may work as well.
 
+**NB!** If you deploy Solr in Jetty, remember to update ```solr.host``` property in Enpoint and Admin modules' configuration files as the default host is ```http://localhost:8080/solr/```. The port number must be changed from 8080 to 8983.
+
 ### Getting the code
 
 There are several of ways to get code, e.g. download it as a [zip](https://github.com/petkivim/location-service/archive/master.zip) file or clone the git repository.
@@ -126,7 +128,7 @@ service.webPath=http://localhost:8080/
 
 ```service.path``` and ```admin.path``` are the absolute path of the project root. ```service.name.postfix``` and ```admin.name.postfix``` are the relative paths of the directories containing the compiled files. 
 
-The absolute paths of compiled files is built according to the following logic:
+The absolute paths of compiled files are built according to the following logic:
 
 ```
 # Endpoint
@@ -146,7 +148,7 @@ In this case the paths result in:
 /home/user/location-service/src/admin/target/admin-x.x.x-RELEASE
 ```
 
-Update src/admin/src/main/webapp/META-INF/context.xml configuration file. "jdbc/mysql" resource's "username", "password" and "url" attributes must be updated. They should contain username, password and connection url for the database connection.
+Update src/admin/src/main/webapp/META-INF/context.xml configuration file. ```jdbc/mysql``` resource's ```username```, ```password``` and ```url``` attributes must be updated. They should contain username, password and connection url for the database connection.
 
 ```
 <Resource name="jdbc/mysql" 
