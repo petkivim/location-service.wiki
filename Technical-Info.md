@@ -26,7 +26,7 @@ Endpoint module has the following configuration files.
 * endpoint/src/main/webapp/WEB-INF/classes/config.properties
 * endpoint/src/main/webapp/META-INF/context.xml
 
-When installing the Endpoint module, ```config.properties``` configuration file must be modified.
+When installing the Endpoint module, ```config.properties``` configuration file must be modified. When installing for production use also ```applicationContext.xml``` file must be modified as the data source object's pool size settings must be updated. By default the pool size settings are set for development environment and the values are insufficient for production use.
 
 #### Admin
 
@@ -40,4 +40,4 @@ Admin module has the following configuration files.
 * admin/src/main/webapp/WEB-INF/classes/config.properties
 * admin/src/main/webapp/META-INF/context.xml
 
-When installing the Admin module, ```config.properties``` and ```context.xml```configuration files must be modified.
+When installing the Admin module, ```config.properties``` and ```context.xml```configuration files must be modified. When installing for production use also ```applicationContext.xml``` file must be modified as the data source object's pool size settings must be updated. By default the pool size settings are set for development environment and the values are insufficient for production use.
