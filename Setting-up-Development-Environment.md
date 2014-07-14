@@ -206,12 +206,19 @@ Adding a new Tomcat server.
 
 * Tools -> Servers -> Add Server
 
+When starting Tomcat from Neatbeans JVM memory settings can be set as follows:
+
+1. Open the Services window and expand Servers
+2. Right-click the Tomcat server and select Properties to open the Servers
+dialog
+2. Click the Platform tab and set the VM options 
+
 ### Running the application
 
-Before starting Tomcat ensure the JAVA_OPTS has the following memory settings:
+Before starting the application ensure the JAVA_OPTS has the following memory settings:
 
 ```
-JAVA_OPTS="-Xms512m -Xmx768m -XX:PermSize=512m -XX:MaxPermSize=512m"
+-Xms512m -Xmx768m -XX:PermSize=512m -XX:MaxPermSize=512m
 ```
 
 Below there are the default URLs of the applications. The default username for the Admin application is "admin" and password "ChangeMe". It's strongly recommended to change the password immediately.
