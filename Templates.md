@@ -1372,27 +1372,27 @@ In some cases, the information related to a tag is placed within an HTML tag in 
         </table>
 _Table 3. Tags supported by Location Service._
 
-The template determines which tags are available. When working with templates, the available tags are displayed in the Available tags menu on the left. To add a tag to the template, simply click on it. Before clicking on a tag, place the cursor where you want to add the tag on the template. Figure 4 illustrates the tags available when working with a library-level template.
+The template determines which tags are available. When working with templates, the available tags are displayed in the Available tags menu on the left. To add a tag to the template, simply click on it. Before clicking on a tag, place the cursor where you want to add the tag on the template. Figure 5 illustrates the tags available when working with a library-level template.
 
 ![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_13.png)
 
-_Figure 4. Tags available for a library-level template._
+_Figure 5. Tags available for a library-level template._
 
 ### 4. Style sheets
 
 The layout of templates is best defined in a separate CSS style sheet to ensure that the layout can be edited as easily and flexibly as possible. If a style sheet is used by several templates, changes made to it immediately show in all of them. The style sheet used in a template is defined in the **head** section.
 
-The service includes one default style sheet, and others can be created freely. This allows for the creation of different style sheets for different types of templates or for templates in different languages. You can freely edit all style sheets, as well as delete style sheets you created. The default style sheet is the only one that cannot be deleted. You may find the colour selector shown in the editor in Figure 5 useful when editing style sheets. The selector displays the hexadecimal value of the chosen colour. Display the colour selector by clicking the colour palette above the **Save** button.
+The service includes one default style sheet, and others can be created freely. This allows for the creation of different style sheets for different types of templates or for templates in different languages. You can freely edit all style sheets, as well as delete style sheets you created. The default style sheet is the only one that cannot be deleted. You may find the colour selector shown in the editor in Figure 6 useful when editing style sheets. The selector displays the hexadecimal value of the chosen colour. Display the colour selector by clicking the colour palette above the **Save** button.
 
 ![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_12.png)
 
-_Figure 5. Using the colour selector to edit style sheets._
+_Figure 6. Using the colour selector to edit style sheets._
 
 To use a style sheet in a template, add a link to the style sheet to the template’s **head** section. A single template may have several style sheets, in which case a link must be added for each of them. It is very easy to add links, since the system generates links to style sheets on the user’s behalf. Select the style sheet you wish to add from the **Css files** list, which includes all the available style sheets, on the left-hand side of the window. The system then adds a style sheet link to the template. Before adding a link, place the cursor where you want to add the link on the template. The default style sheet is listed as Default, while the others are listed by the name given to them at the time they were created.
 
 ![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_16.png)
 
-**Figure 6. Css files list.**
+_Figure 7. Css files list._
 
 The following example shows a link to the default style sheet, with TEST representing the owner code of the organization. **NB! TEST must be replaced with the organization’s own owner code.** 
 
@@ -1404,7 +1404,7 @@ The following example shows a link to the default style sheet, with TEST represe
 
 ![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_14.png)
 
-_Figure 7. Creating a new style sheet._
+_Figure 8. Creating a new style sheet._
 
 1. Write the name of the new style sheet in the **Add new style sheet** field. **NB!** Do not include the .css extension, since it will be added to the file name automatically.
 2. Click the **Add** button.
@@ -1423,7 +1423,7 @@ It is very easy to include the jQuery library and your own scripts in templates:
 
 ![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_17.png)
 
-_Figure 8. Adding a link to a script or the jQuery library to a template._
+_Figure 9. Adding a link to a script or the jQuery library to a template._
 
 The following example illustrates links to the jQuery library (included in Location Service) and to a user-created script.js file in the template’s head section.
 
@@ -1450,7 +1450,7 @@ When linking directly to the latest version, keep in mind that some of the techn
 
 ![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_15.png)
 
-_Figure 9. Creating a new script._
+_Figure 10. Creating a new script._
 
 1. Enter the name of the script in the **Add new script** field. **NB!** Do not include the .js extension, since it will be added to the file name automatically.
 2. Click the Add button.
@@ -1465,7 +1465,7 @@ In Location Service, templates can include JavaScript/jQuery plugins available t
 
 ![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_18.png)
 
-_Figure 10. Plugins menu._
+_Figure 11. Plugins menu._
 
 The use of plugins is defined for individual templates, which means that the same plugins do not need to be used in all the templates. To implement a plugin, include the jQuery library and the plugin in the template’s head section in the same way you would with your own scripts. Implementation also calls for plugin-specific measures, which are described in greater detail in connection with each plugin.
 
