@@ -1,6 +1,6 @@
 Users can change their password and update their email address in the Account section.
 
-![](https://wiki.helsinki.fi/download/attachments/85502541/account_1.png?version=1&modificationDate=1333169636272&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/account_1.png)
 
 _Figure 1. Account section._
 
