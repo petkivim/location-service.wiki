@@ -7,7 +7,7 @@ The Statistics section offers simple statistical data about the number of indivi
 
 ### 1. Search form
 
-![](https://wiki.helsinki.fi/download/attachments/94571990/statistics_1.png?version=1&modificationDate=1350130118269&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/statistics_1.png)
 
 _Figure 1. Statistics search form._
 
