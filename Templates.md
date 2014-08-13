@@ -75,7 +75,7 @@ The service needs five templates for each of the added [[languages|Languages]] t
         </table>
 _Table 1. Compulsory templates._
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_1.png?version=2&modificationDate=1332602357944&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_1.png)
 
 _Figure 1. Compulsory templates._
 
@@ -87,7 +87,7 @@ Compulsory templates can be created automatically when adding a new language, or
 
 All page templates are based on the default template (System template), which serves as a standard. This means that the common basic information is added automatically to new templates, saving you from having to add it separately each time you create a template. Figure 2 shows the location of the button used to edit the default template on the Templates page.
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_2.png?version=2&modificationDate=1335589307192&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_2.png)
 
 _Figure 2. Edit button for the default template._
 
@@ -206,13 +206,13 @@ The system decides which template to use based on the location information found
 
 To create a new template, choose the language in the **Languages** menu and click **Add new template**. The button and menu are shown in Figure 3.
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_3.png?version=2&modificationDate=1335589379480&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_3.png)
 
 _Figure 3. The Languages menu and Add new template button._
 
 Clicking Add new template opens the Add new template view (Figure 4), which you use to create a new template.
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_4.png?version=1&modificationDate=1354783054914&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_4.png)
 
 _Figure 4. Add new template view._
 
@@ -1374,7 +1374,7 @@ _Table 3. Tags supported by Location Service._
 
 The template determines which tags are available. When working with templates, the available tags are displayed in the Available tags menu on the left. To add a tag to the template, simply click on it. Before clicking on a tag, place the cursor where you want to add the tag on the template. Figure 4 illustrates the tags available when working with a library-level template.
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_13.png?version=2&modificationDate=1354782591070&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_13.png)
 
 _Figure 4. Tags available for a library-level template._
 
@@ -1384,13 +1384,13 @@ The layout of templates is best defined in a separate CSS style sheet to ensure 
 
 The service includes one default style sheet, and others can be created freely. This allows for the creation of different style sheets for different types of templates or for templates in different languages. You can freely edit all style sheets, as well as delete style sheets you created. The default style sheet is the only one that cannot be deleted. You may find the colour selector shown in the editor in Figure 5 useful when editing style sheets. The selector displays the hexadecimal value of the chosen colour. Display the colour selector by clicking the colour palette above the **Save** button.
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_12.png?version=1&modificationDate=1332677970619&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_12.png)
 
 _Figure 5. Using the colour selector to edit style sheets._
 
 To use a style sheet in a template, add a link to the style sheet to the template’s **head** section. A single template may have several style sheets, in which case a link must be added for each of them. It is very easy to add links, since the system generates links to style sheets on the user’s behalf. Select the style sheet you wish to add from the **Css files** list, which includes all the available style sheets, on the left-hand side of the window. The system then adds a style sheet link to the template. Before adding a link, place the cursor where you want to add the link on the template. The default style sheet is listed as Default, while the others are listed by the name given to them at the time they were created.
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_16.png?version=2&modificationDate=1354782663760&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_16.png)
 
 **Figure 6. Css files list.**
 
@@ -1402,7 +1402,7 @@ The following example shows a link to the default style sheet, with TEST represe
 
 #### 4.1 Creating a new style sheet
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_14.png?version=1&modificationDate=1332685744994&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_14.png)
 
 _Figure 7. Creating a new style sheet._
 
@@ -1421,7 +1421,7 @@ Location Service contains a few pre-defined scripts, or plugins, as well as the 
 
 It is very easy to include the jQuery library and your own scripts in templates: the editor used for templates offers all the functionality required. If, however, the files are not stored in Location Service, you must include them (i.e., add the links to them) manually. You can easily add scripts and the jQuery library to a template by using the menu on the left-hand side. Your own scripts are listed under the Scripts heading and the jQuery library under the jQuery heading. On the template, place the cursor where you want to make the addition, and click the appropriate script in the menu.
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_17.png?version=2&modificationDate=1354782663767&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_17.png)
 
 _Figure 8. Adding a link to a script or the jQuery library to a template._
 
@@ -1448,7 +1448,7 @@ When linking directly to the latest version, keep in mind that some of the techn
 
 #### 5.1 Creating a new script
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_15.png?version=1&modificationDate=1332685820248&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_15.png)
 
 _Figure 9. Creating a new script._
 
@@ -1463,7 +1463,7 @@ _Figure 9. Creating a new script._
 
 In Location Service, templates can include JavaScript/jQuery plugins available to all users. Plugins are used, among other things, to add dynamic functionality to pages displayed to users. Examples of such functionality include the creation of a list of locations dealing with the same subject matter. A list of plugins offered by the service is displayed under the Plugins heading to the left of the editing view. New plugins are added to the service as requested by users.
 
-![](https://wiki.helsinki.fi/download/attachments/85502648/templates_18.png?version=2&modificationDate=1354782663774&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_18.png)
 
 _Figure 10. Plugins menu._
 
