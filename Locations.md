@@ -323,13 +323,13 @@ Shelf-level information includes the basic information in Table 1, as well as th
 
 Begin to map locations by first selecting a map in the **Map** menu. This displays the **Add/edit areas** button under the menu, as shown in the figure. If you select a different map, any areas selected on the previous map will be erased.
 
-![](https://wiki.helsinki.fi/download/attachments/85502515/add_areas_1.png?version=1&modificationDate=1332586294088&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/add_areas_1.png)
 
 _Figure 1. Add/edit areas button._
 
 Areas are selected in a popup window displayed by clicking the **Add/edit areas** button.
 
-<a href="https://wiki.helsinki.fi/download/attachments/85502515/add_areas_2.png?version=1&modificationDate=1332586410770&api=v2"><img src="https://wiki.helsinki.fi/download/attachments/85502515/add_areas_2.png?version=1&modificationDate=1332586410770&api=v2" width="444px" height="332px" /></a>
+<a href="https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/add_areas2.png" target="new"><img src="https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/add_areas_2.png" width="444px" height="332px" /></a>
 
 _Figure 2. Add/edit areas window._
 
@@ -373,7 +373,7 @@ http://localhost:8080/admin/locations.htm?index=true
 
 It's possible to search locations using the search form located on top of the Locations page. It's possible to search by the following criterias: name, call number, location code and collection code.
 
-![](https://wiki.helsinki.fi/download/attachments/125051931/search.png?version=1&modificationDate=1385383217891&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/search.png)
 
 _Figure 3. Locations search form._
 
