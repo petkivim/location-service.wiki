@@ -1,4 +1,4 @@
-![](https://wiki.helsinki.fi/download/attachments/96702174/templates_19.png?version=1&modificationDate=1354785392504&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/templates_19.png)
 
 1. Choose the language of the template in the **Languages** menu.
 2. Click **Add new template**.
