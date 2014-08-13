@@ -329,7 +329,7 @@ _Figure 1. Add/edit areas button._
 
 Areas are selected in a popup window displayed by clicking the **Add/edit areas** button.
 
-<a href="https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/add_areas2.png" target="new"><img src="https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/add_areas_2.png" width="444px" height="332px" /></a>
+<a href="https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/add_areas_2.png" target="new"><img src="https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/add_areas_2.png" width="444px" height="332px" /></a>
 
 _Figure 2. Add/edit areas window._
 
