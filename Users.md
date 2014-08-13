@@ -5,7 +5,7 @@ The Location Service has three user groups:
 
 The Users section is restricted to ADMIN and LOCAL_ADMIN users only. ADMIN users can add, edit and delete information related to all the users in the system. LOCAL_ADMIN users can add, edit and delete information related to users of their own organization. 
 
-![](https://wiki.helsinki.fi/download/attachments/125052732/users1.png?version=2&modificationDate=1385453398007&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/users1.png)
 
 _Figure 1. Users section._
 
@@ -67,7 +67,7 @@ Table 1 describes the basic information related to users.
         </table>
 _Table 1. Basic information related to users._
 
-![](https://wiki.helsinki.fi/download/attachments/125052732/users2.png?version=1&modificationDate=1385453398018&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/users2.png)
 
 _Figure 2. Add new user form from LOCAL_ADMIN's view._
 
