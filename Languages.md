@@ -1,8 +1,6 @@
 You can define an unrestricted number of languages in Location Service. This enables the service to be implemented in any language. However, the service contains a great deal of language-specific information, the entry and maintenance of which increase the maintenance workload. Consequently, you should carefully consider the need for adding languages. Languages can also be added after the service has been deployed.
 
-![](¨https://wiki.helsinki.fi/download/attachments/85502535/languages_1.png?version=1&modificationDate=1332599794685&api=v2)
-
-![](https://wiki.helsinki.fi/download/attachments/85502535/languages_1.png?version=1&modificationDate=1332599794685&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/languages_1.png)
 
 _Figure 1. Adding a new language._
 
