@@ -16,7 +16,7 @@ The drawing colour specifies the colour used to indicate the map location of a p
 
 Drawing colours and opacity can be specified for the entire service or for [[individual maps|Images-and-Maps#22-drawing-colour-and-opacity]]. The default settings defined on the Settings page affect all maps, unless otherwise specified for an [[individual map|Images-and-Maps#22-drawing-colour-and-opacity]]. Define the default settings in the Drawing Settings section on the Settings page.
 
-![](https://wiki.helsinki.fi/download/attachments/85502539/settings_1.png?version=1&modificationDate=1333170391106&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/settings_1.png)
 
 _Figure 1. Default settings for the drawing colour and opacity of maps._
 
@@ -32,7 +32,7 @@ Filters defined as active are executed in connection with each location search. 
 
 **Example:** Location identifiers X, Y and Z all refer to the same departmental library. You can enter the library in Location Service by defining only one of the three alternatives, e.g., X, as its location identifier. You then define filters for the other two, indicating to the service that identifiers Y and Z actually refer to X. The filters are executed every time the location is searched and they are defined using regular expressions.
 
-![](https://wiki.helsinki.fi/download/attachments/85502539/settings_2.png?version=1&modificationDate=1333172917310&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/settings_2.png)
 
 _Figure 2. Preprocessing redirects section on the Settings page._
 
@@ -112,7 +112,7 @@ _Table 2. Filters described in the example._
 
 In practice, the filters listed in Table 2 mean that the letter ‘Y’ or ‘Z’ found at the beginning of the location identifier is replaced with the letter ‘X’. If the **Condition** column contains a ‘^’ character, the string in the column must be at the beginning of the location identifier. Should the location identifier contain other information in addition to the letter ‘Y’ or ‘Z’, it would not be affected, since the **Condition** field performs the operation only on the first character, provided it is a ‘Y’ or a ‘Z’. However, if the value in the field is ‘^Y.*’, the letter ‘Y’ and every character following it will be replaced with the letter ‘X’. The reason for this is that the condition ‘^Y.*’ indicates the letter ‘Y’ and any character after it. In regular expressions, a full stop (.) means any character, and an asterisk (*) means 0–n repetitions of the preceding symbol.
 
-![](https://wiki.helsinki.fi/download/attachments/85502539/settings_3.png?version=1&modificationDate=1333185990499&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/settings_3.png)
 
 _Figure 3. Filters described in the example._
 
@@ -266,7 +266,7 @@ To delete a filter, click the red cross on the same row. This erases the **Condi
 
 Location Service allows you to create redirects for editing and re-defining location information if the Location Service database does not return any matches to the location search. Redirects are executed only when the service does not find location information at the level of library, collection or shelf, while filters are executed every time a location is searched. Similar to filters, redirects use the value of the callno parameter passed to Location Service.
 
-![](https://wiki.helsinki.fi/download/attachments/85502539/settings_4.png?version=1&modificationDate=1333187878765&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/settings_4.png)
 
 _Figure 4. Location not found redirects section on the Settings page._
 
@@ -278,7 +278,7 @@ The main difference between filters and redirects is that they are executed at d
 
 Use the [[Exporter interface|Exporter Interface]] section on the Settings page to edit the access settings for the [[Exporter interface|Exporter Interface]], which allows for XML transfers and searches in Location Service. The interface can be defined to allow access to everyone or be available for specific IP addresses only. The meanings of the fields related to the interface are described in Table 4.
 
-![](https://wiki.helsinki.fi/download/attachments/85502539/settings_5.png?version=1&modificationDate=1333193471852&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/settings_5.png)
 
 _Figure 5. Settings for the Exporter interface._
 
