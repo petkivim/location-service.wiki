@@ -15,7 +15,7 @@ Images and maps are primarily displayed in connection with [[location|Locations]
 
 Images can be added as links or by uploading the files to Location Service. The service verifies that the added links work, and displays a notification of any invalid links. Supported file formats include JPG, PNG, GIF and BMP. Each image must be supplied with a description, the URL address of the image or its location on the workstation. The text entered in the Description field will only be displayed in the menus of the maintenance interface.
 
-![](https://wiki.helsinki.fi/download/attachments/85502533/images_1.png?version=1&modificationDate=1332595244867&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/images_1.png)
 
 _Figure 1. Adding a new image._
 
@@ -27,7 +27,7 @@ Maps are language-specific while images are not. When adding maps to the service
 
 Maps can be added as links or by uploading the files to Location Service. The service verifies that the added links work, and displays a notification of any invalid links. Supported file formats include JPG, PNG, GIF and BMP. Each map must be supplied with a description, the URL address of the image or the location of the file on the workstation. The text entered in the Description field will only be displayed in the menus of the maintenance interface.
 
-![](https://wiki.helsinki.fi/download/attachments/85502533/maps_3.png?version=1&modificationDate=1332595811271&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/maps_3.png)
 
 _Figure 2. Adding a new map._
 
@@ -48,7 +48,7 @@ The drawing colour specifies the colour used to indicate the map location of a p
 
 Drawing colours and opacity can be specified for the [[entire service|Settings#1-drawing-colour-and-opacity-of-maps]] or for individual maps. [[Service-wide settings|Settings#1-drawing-colour-and-opacity-of-maps]] affect all maps, unless otherwise specified for an individual map. You may use non-default settings for an individual map’s drawing colour, opacity value, or both. If you want to change the drawing colour but keep the default opacity, specify the drawing colour in the map settings and leave the opacity field empty. If instead you want to change the opacity of a map, leave the field for the drawing colour empty, as shown in Figure 3.
 
-![](https://wiki.helsinki.fi/download/attachments/85502533/maps_2.png?version=1&modificationDate=1332594813701&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/maps_2.png)
 
 _Figure 3. Modifying the opacity of an individual map while keeping the default drawing colour intact._
 
@@ -56,7 +56,7 @@ The drawing colour and opacity of maps are defined on the Settings and Maps page
 
 You can use the graphic colour selector in Figure 4, displayed by clicking on the **Drawing color** field, to help you specify colours. The selector automatically enters a hexadecimal character equivalent to the selected colour in the **Drawing color** field.
 
-![](https://wiki.helsinki.fi/download/attachments/85502533/maps_1.png?version=2&modificationDate=1332594525902&api=v2)
+![](https://raw.githubusercontent.com/petkivim/location-service/master/wiki/images/maps_1.png)
 
 _Figure 4. Graphic colour selector._
 
