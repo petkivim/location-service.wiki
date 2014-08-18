@@ -191,6 +191,8 @@ postgresql-9.1-901.jdbc4.jar
 
 If you want to use your GMail account for sending email, use the following configuration.
 
+**NB!** Configuring email account is not mandatory, you can run the applications without it. 
+
 ```
 mail.host=smtp.gmail.com
 mail.port=587
