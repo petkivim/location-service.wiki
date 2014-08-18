@@ -27,6 +27,8 @@ This document describes how a developer's workstation can be setup.
 
 Setting up the database is explained [[here|Installation#database]].
 
+**NB!** If you want to create or update the database schema automatically using Hibernate's auto update feature(```hbm2ddl.auto=update```), the default database users have insufficient rights as they cannot create or drop databases/tables. In development environment you can create a new user with all the privileges or grant all the privileges to the default database users (loc_ser_login, loc_ser_admin, loc_ser).
+
 ### Solr
 
 Setting up Solr for production environment is explained [[here|Installation#solr]].
