@@ -93,6 +93,7 @@ rm endpoint.war
 ```
 
 * Update config.properties configuration file. The following properties must be updated: ```service.webPath```, ```db.user```, ```db.password```, ```db.jdbcUrl```, ```mail.host```, ```mail.port```, ```mail.user```, ```mail.password```.
+
   * **NB!** If you're using the default database users (loc_ser_login, loc_ser_admin, loc_ser) created by the ```create_db_users.sql```script, there's no need to update ```db.user``` and ```db.password``` properties.
 
 ```
@@ -102,6 +103,7 @@ tomcat.home/webapps/endpoint/WEB-INF/classes/config.properties
 * By default tha application can be accessed at http://localhost:8080/endpoint. For a server install the URL (service.webPath property) needs to be updated from http://localhost:8080/ to an address that will be accessible publicly.
 
 * If you want to use your GMail account for sending email, please use the following configuration.
+  * **NB!** Configuring email account is not mandatory, you can run the application without it. 
 
 ```
 mail.host=smtp.gmail.com
@@ -136,6 +138,7 @@ rm admin.war
 ```
 
 * Update config.properties configuration file. The following properties must be updated: ```service.webPath```, ```db.user```, ```db.password```, ```db.jdbcUrl```, ```mail.host```, ```mail.port```, ```mail.user```, ```mail.password```.
+
   * **NB!** If you're using the default database users (loc_ser_login, loc_ser_admin, loc_ser) created by the ```create_db_users.sql```script, there's no need to update ```db.user``` and ```db.password``` properties.
 
 ```
@@ -145,6 +148,7 @@ tomcat.home/webapps/admin/WEB-INF/classes/config.properties
 * By default tha application can be accessed at http://localhost:8080/admin. For a server install the URL (service.webPath property) needs to be updated from http://localhost:8080/ to an address that will be accessible publicly.
 
 * If you want to use your GMail account for sending email, please use the following configuration.
+  * **NB!** Configuring email account is not mandatory, you can run the application without it. 
 
 ```
 mail.host=smtp.gmail.com
