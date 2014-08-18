@@ -91,6 +91,8 @@ The project can be imported into different IDEs, but currently this section cove
 
 Update config.properties configuration file. The following properties must be updated: ```service.webPath```, ```db.user```, ```db.password```, ```db.jdbcUrl```, ```mail.host```, ```mail.port```, ```mail.user```, ```mail.password```.
 
+**NB!** If you're using the default database users (loc_ser_login, loc_ser_admin, loc_ser) created by the ```create_db_users.sql```script, there's no need to update ```db.user``` and ```db.password``` properties.
+
 ```
 src/endpoint/src/main/webapp/WEB-INF/classes/config.properties
 ```
@@ -123,6 +125,8 @@ In this case the path results in:
 #### Admin settings
 
 Update config.properties configuration file. The following properties must be updated: ```service.webPath```, ```db.user```, ```db.password```, ```db.jdbcUrl```, ```mail.host```, ```mail.port```, ```mail.user```, ```mail.password```.
+
+**NB!** If you're using the default database users (loc_ser_login, loc_ser_admin, loc_ser) created by the ```create_db_users.sql```script, there's no need to update ```db.user``` and ```db.password``` properties.
 
 ```
 src/admin/src/main/webapp/WEB-INF/classes/config.properties
