@@ -29,6 +29,15 @@ Setting up the database is explained [[here|Installation#database]].
 
 **NB!** If you want to create or update the database schema automatically using Hibernate's auto update feature(```hbm2ddl.auto=update```), the default database users have insufficient rights as they cannot create or drop databases/tables. In development environment you can create a new user with all the privileges or grant all the privileges to the default database users (loc_ser_login, loc_ser_admin, loc_ser).
 
+Default passwords for the database users are listed below.
+
+* username: loc_ser_login, password: location_service_login
+  * Used for the admin application's user authentication only
+* username: loc_ser_admin, password: location_service_admin
+  * Used by the admin application
+* username: loc_ser, password: location_service
+  * Used by the endpoint application
+
 ### Solr
 
 Setting up Solr for production environment is explained [[here|Installation#solr]].
