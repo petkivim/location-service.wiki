@@ -3,6 +3,7 @@
   * [[Glossary|Glossary]]
 * User Guides
   * [[Installation|Installation]]
+  * [[Migration from version x.x.x to x.y.z|Migration]]
   * [[Deployment|Deployment]]
   * [[Maintenance|Maintenance]]
 * Technical Documentation
