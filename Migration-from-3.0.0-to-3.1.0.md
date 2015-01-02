@@ -105,13 +105,13 @@ WEB-INF/classes/config.properties -> tomcat.home/webapps/admin/WEB-INF/classes/c
 META-INF/context.xml -> tomcat.home/webapps/admin/META-INF/context.xml
 ```
 
-* Manually restore all the modified property values to ```tomcat.home/webapps/endpoint/WEB-INF/applicationContext.cml``` configuration file.
+* Manually restore all the modified property values to ```tomcat.home/webapps/admin/WEB-INF/applicationContext.cml``` configuration file.
 
 * Give the following rights to the tomcat user in ```tomcat.home/webapps/admin/owners``` directory.
 
 ```
-chgrp -R tomcat tomcat.home/webapps/endpoint/owners/
-chmod -R 770 tomcat.home/webapps/endpoint/owners/
+chgrp -R tomcat tomcat.home/webapps/admin/owners/
+chmod -R 770 tomcat.home/webapps/admin/owners/
 ```
 
 ### After Migration
