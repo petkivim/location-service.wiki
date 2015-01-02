@@ -1,7 +1,12 @@
-Migrating from Location Service 3.0.0 to 3.1.0
-================
+### Table of contents
 
 * [Before the migration](Migration-from-3.0.0-to-3.1.0#before-the-migration)
+** [Endpoint](Migration-from-3.0.0-to-3.1.0#endpoint)
+** [Admin](Migration-from-3.0.0-to-3.1.0#admin)
+* [Migration](Migration-from-3.0.0-to-3.1.0#migration)
+** [Endpoint](Migration-from-3.0.0-to-3.1.0#migrating-endpoint)
+** [Admin](Migration-from-3.0.0-to-3.1.0#migrating-admin)
+* [Migration](Migration-from-3.0.0-to-3.1.0#after-migration)
 
 ### Before the migration
 
@@ -33,7 +38,7 @@ If properties in ```WEB-INF/applicationContext.xml``` have been modified, all th
 
 During the migration Tomcat service must be stopped. Tomat can be restarted as soon as the migration has been completed.
 
-#### Endpoint
+#### Migrating Endpoint
 
 * Backup files and folders listed in the Before the Migration section.
 
@@ -70,7 +75,7 @@ chgrp -R tomcat tomcat.home/webapps/endpoint/owners/
 chmod -R 770 tomcat.home/webapps/endpoint/owners/
 ```
 
-#### Admin
+#### Migrating Admin
 
 * Backup files and folders listed in the Before the Migration section.
 
