@@ -1,6 +1,8 @@
 Migrating from Location Service 3.0.0 to 3.1.0
 ================
 
+* [Before the migration](Migration-from-3.0.0-to-3.1.0#before-the-migration)
+
 ### Before the migration
 
 During the migration all the configuration files and user directories will be emptied and replaced with default values. This means that all the user specific content will be lost and configurations are set to default. To avoid this, it's very important to take copies of certain files and directories prior to the migration, so that they can be restored afterwards.
