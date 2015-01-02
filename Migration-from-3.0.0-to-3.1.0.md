@@ -1,12 +1,14 @@
 ### Table of contents
 
 * [Before the migration](Migration-from-3.0.0-to-3.1.0#before-the-migration)
-** [Endpoint](Migration-from-3.0.0-to-3.1.0#endpoint)
-** [Admin](Migration-from-3.0.0-to-3.1.0#admin)
+  * [Endpoint](Migration-from-3.0.0-to-3.1.0#endpoint)
+  * [Admin](Migration-from-3.0.0-to-3.1.0#admin)
 * [Migration](Migration-from-3.0.0-to-3.1.0#migration)
-** [Endpoint](Migration-from-3.0.0-to-3.1.0#migrating-endpoint)
-** [Admin](Migration-from-3.0.0-to-3.1.0#migrating-admin)
+  * [Endpoint](Migration-from-3.0.0-to-3.1.0#migrating-endpoint)
+  * [Admin](Migration-from-3.0.0-to-3.1.0#migrating-admin)
 * [Migration](Migration-from-3.0.0-to-3.1.0#after-migration)
+
+Migration from Location Service 3.0.0 to 3.1.0 is straightforward as only endpoint and admin web applications need to be updated. No database or index changes are required.
 
 ### Before the migration
 
