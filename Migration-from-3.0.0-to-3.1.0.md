@@ -16,7 +16,7 @@ During the migration all the configuration files and user directories will be em
 
 Before starting the migration, copy the files and folders mentioned below to another folder. You need them for restoring your configurations after the migration.
 
-#### Enpoint
+#### Endpoint
 
 ```
 owners/
