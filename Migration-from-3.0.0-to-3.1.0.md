@@ -19,26 +19,26 @@ Before starting the migration, copy the files and folders mentioned below to ano
 #### Endpoint
 
 ```
-owners/
-WEB-INF/classes/config.properties
-META-INF/context.xml
+tomcat.home/webapps/endpoint/owners/
+tomcat.home/webapps/endpoint/WEB-INF/classes/config.properties
+tomcat.home/webapps/endpoint/META-INF/context.xml
 ```
 
-If properties in ```WEB-INF/applicationContext.xml``` have been modified, all the modified property values must be manually set again after the migration. The whole file cannot be coped and restored as the contents of the file will change in the upgrade, and the old file is not compatible with the new version. 
+If properties in ```tomcat.home/webapps/endpoint/WEB-INF/applicationContext.xml``` have been modified, all the modified property values must be manually set again after the migration. The whole file cannot be coped and restored as the contents of the file will change in the upgrade, and the old file is not compatible with the new version. 
 
 #### Admin
 
 ```
-owners/
-WEB-INF/classes/config.properties
-META-INF/context.xml
+tomcat.home/webapps/admin/owners/
+tomcat.home/webapps/admin/WEB-INF/classes/config.properties
+tomcat.home/webapps/admin/META-INF/context.xml
 ```
 
-If properties in ```WEB-INF/applicationContext.xml``` have been modified, all the modified property values must be manually set again after the migration. The whole file cannot be coped and restored as the contents of the file will change in the upgrade, and the old file is not compatible with the new version. 
+If properties in ```tomcat.home/webapps/admin/WEB-INF/applicationContext.xml``` have been modified, all the modified property values must be manually set again after the migration. The whole file cannot be coped and restored as the contents of the file will change in the upgrade, and the old file is not compatible with the new version. 
 
 ### Migration
 
-During the migration Tomcat service must be stopped. Tomat can be restarted as soon as the migration has been completed.
+During the migration Tomcat service must be stopped. Tomcat can be restarted as soon as the migration has been completed.
 
 #### Migrating Endpoint
 
